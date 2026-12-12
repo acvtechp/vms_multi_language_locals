@@ -120,6 +120,8 @@
     "devices": "장치들",
     "admin": "관리자",
     "admins": "관리자들",
+    "student": "학생",
+    "students": "학생",
     "device_manufacturers": "장치 제조사",
     "device_manufacturer": "장치 제조사",
     "device_models": "장치 모델",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "책갈피 하위 모듈",
     "master_bookmark_page": "책갈피 페이지",
     "master_organisation": "마스터 조직",
-    "master_organisation_sub_company": "조직 하위 회사",
+    "master_institution_branch": "기관 지점",
     "master_organisation_subsidiary": "조직 자회사",
     "master_organisation_branch": "조직 지사",
     "master_organisation_color": "조직 색상",
@@ -3411,7 +3413,16 @@
     "title": "제목",
     "notes": "메모"
   },
+  "p_organisation_holiday": {
+    "holiday": "공휴일",
+    "holiday_details": "공휴일 상세 정보",
+    "holiday_date": "공휴일 날짜",
+    "holiday_type": "공휴일 유형",
+    "title": "제목",
+    "notes": "노트"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "알림판",
     "notice_details": "공지 상세 정보",
     "notice_date_time": "공지 일시",
     "notice_subject": "공지 제목",

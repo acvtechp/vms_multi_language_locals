@@ -120,6 +120,8 @@
     "devices": "Dispositivi",
     "admin": "Amministratore",
     "admins": "Amministratori",
+    "student": "Studente",
+    "students": "Studenti",
     "device_manufacturers": "Produttori dispositivi",
     "device_manufacturer": "Produttore dispositivo",
     "device_models": "Modelli dispositivi",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Sottomodulo segnalibro",
     "master_bookmark_page": "Pagina segnalibro",
     "master_organisation": "Organizzazione principale",
-    "master_organisation_sub_company": "Sottoazienda organizzazione",
+    "master_institution_branch": "Filiale dell'istituto",
     "master_organisation_subsidiary": "Società controllata organizzazione",
     "master_organisation_branch": "Filiale organizzazione",
     "master_organisation_color": "Colore organizzazione",
@@ -3411,7 +3413,16 @@
     "title": "Titolo",
     "notes": "Note"
   },
+  "p_organisation_holiday": {
+    "holiday": "Festività",
+    "holiday_details": "Dettagli festività",
+    "holiday_date": "Data festività",
+    "holiday_type": "Tipo di festività",
+    "title": "Titolo",
+    "notes": "Note"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Bacheca degli avvisi",
     "notice_details": "Dettagli Avviso",
     "notice_date_time": "Data e Ora Avviso",
     "notice_subject": "Oggetto Avviso",

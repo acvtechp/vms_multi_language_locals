@@ -120,6 +120,8 @@
     "devices": "מכשירים",
     "admin": "מנהל",
     "admins": "מנהלים",
+    "student": "תלמיד",
+    "students": "תלמידים",
     "device_manufacturers": "יצרני מכשירים",
     "device_manufacturer": "יצרן מכשיר",
     "device_models": "דגמי מכשירים",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "תת-מודול סימניות",
     "master_bookmark_page": "דף סימניות",
     "master_organisation": "ארגון אב",
-    "master_organisation_sub_company": "תת-חברה בארגון",
+    "master_institution_branch": "סניף מוסד",
     "master_organisation_subsidiary": "חברת בת בארגון",
     "master_organisation_branch": "סניף ארגון",
     "master_organisation_color": "צבע ארגון",
@@ -3411,7 +3413,16 @@
     "title": "כותרת",
     "notes": "הערות"
   },
+  "p_organisation_holiday": {
+    "holiday": "חג",
+    "holiday_details": "פרטי חג",
+    "holiday_date": "תאריך חג",
+    "holiday_type": "סוג חג",
+    "title": "כותרת",
+    "notes": "הערות"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "לוח מודעות",
     "notice_details": "פרטי הודעה",
     "notice_date_time": "תאריך ושעת הודעה",
     "notice_subject": "נושא הודעה",

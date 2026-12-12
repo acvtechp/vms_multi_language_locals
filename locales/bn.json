@@ -120,6 +120,8 @@
     "devices": "ডিভাইসসমূহ",
     "admin": "অ্যাডমিন",
     "admins": "অ্যাডমিনগণ",
+    "student": "ছাত্র",
+    "students": "ছাত্রছাত্রীরা",
     "device_manufacturers": "ডিভাইস প্রস্তুতকারক",
     "device_manufacturer": "ডিভাইস প্রস্তুতকারক",
     "device_models": "ডিভাইস মডেল",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "বুকমার্ক সাব মডিউল",
     "master_bookmark_page": "বুকমার্ক পেজ",
     "master_organisation": "মাস্টার অর্গানাইজেশন",
-    "master_organisation_sub_company": "অর্গানাইজেশন সাব কোম্পানি",
+    "master_institution_branch": "প্রতিষ্ঠানের শাখা",
     "master_organisation_subsidiary": "অর্গানাইজেশন সাবসিডিয়ারি",
     "master_organisation_branch": "অর্গানাইজেশন ব্রাঞ্চ",
     "master_organisation_color": "অর্গানাইজেশন কালার",
@@ -3411,7 +3413,16 @@
     "title": "শিরোনাম",
     "notes": "নোট"
   },
+  "p_organisation_holiday": {
+    "holiday": "ছুটির দিন",
+    "holiday_details": "ছুটির বিবরণ",
+    "holiday_date": "ছুটির তারিখ",
+    "holiday_type": "ছুটির ধরণ",
+    "title": "শিরোনাম",
+    "notes": "নোট"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "নোটিশ বোর্ড",
     "notice_details": "বিজ্ঞপ্তির বিবরণ",
     "notice_date_time": "বিজ্ঞপ্তির তারিখ ও সময়",
     "notice_subject": "বিজ্ঞপ্তির বিষয়",

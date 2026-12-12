@@ -120,6 +120,8 @@
     "devices": "Urządzenia",
     "admin": "Administrator",
     "admins": "Administratorzy",
+    "student": "Uczeń",
+    "students": "Uczniowie",
     "device_manufacturers": "Producenci urządzeń",
     "device_manufacturer": "Producent urządzenia",
     "device_models": "Modele urządzeń",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Podmoduł zakładki",
     "master_bookmark_page": "Strona zakładki",
     "master_organisation": "Organizacja nadrzędna",
-    "master_organisation_sub_company": "Podfirma organizacji",
+    "master_institution_branch": "Oddział instytucji",
     "master_organisation_subsidiary": "Spółka zależna organizacji",
     "master_organisation_branch": "Oddział organizacji",
     "master_organisation_color": "Kolor organizacji",
@@ -3411,7 +3413,16 @@
     "title": "Tytuł",
     "notes": "Uwagi"
   },
+  "p_organisation_holiday": {
+    "holiday": "Święto",
+    "holiday_details": "Szczegóły święta",
+    "holiday_date": "Data święta",
+    "holiday_type": "Typ święta",
+    "title": "Tytuł",
+    "notes": "Notatki"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Tablica ogłoszeń",
     "notice_details": "Szczegóły ogłoszenia",
     "notice_date_time": "Data i godzina ogłoszenia",
     "notice_subject": "Temat ogłoszenia",

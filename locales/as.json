@@ -120,6 +120,8 @@
     "devices": "যন্ত্ৰসমূহ",
     "admin": "প্ৰশাসক",
     "admins": "প্ৰশাসকসকল",
+    "student": "छात्र",
+    "students": "छात्र sakol",
     "device_manufacturers": "যন্ত্ৰ নিৰ্মাতা",
     "device_manufacturer": "যন্ত্ৰ নিৰ্মাতা",
     "device_models": "যন্ত্ৰৰ আৰ্হি",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "বুকমার্ক ছাব মডিউল",
     "master_bookmark_page": "বুকমার্ক পৃষ্ঠা",
     "master_organisation": "মাষ্টাৰ সংগঠন",
-    "master_organisation_sub_company": "সংগঠনৰ উপ-কোম্পানী",
+    "master_institution_branch": "প্ৰতিষ্ঠানৰ শাখা",
     "master_organisation_subsidiary": "সংগঠনৰ সহযোগী",
     "master_organisation_branch": "সংগঠনৰ শাখা",
     "master_organisation_color": "সংগঠনৰ ৰং",
@@ -3411,7 +3413,16 @@
     "title": "শীৰ্ষক",
     "notes": "টোকা"
   },
+  "p_organisation_holiday": {
+    "holiday": "ছুটি",
+    "holiday_details": "ছুটিৰ বিৱরণ",
+    "holiday_date": "ছুটিৰ তাৰিখ",
+    "holiday_type": "ছুটিৰ ধৰণ",
+    "title": "শীৰ্ষক",
+    "notes": "টোকা"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "জাননী ব’ৰ্ড",
     "notice_details": "নটিচৰ বিৱৰণ",
     "notice_date_time": "নটিচৰ তাৰিখ আৰু সময়",
     "notice_subject": "নটিচৰ বিষয়",

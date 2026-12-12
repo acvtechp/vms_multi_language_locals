@@ -120,6 +120,8 @@
     "devices": "อุปกรณ์",
     "admin": "ผู้ดูแลระบบ",
     "admins": "ผู้ดูแลระบบ",
+    "student": "นักเรียน",
+    "students": "นักเรียน",
     "device_manufacturers": "ผู้ผลิตอุปกรณ์",
     "device_manufacturer": "ผู้ผลิตอุปกรณ์",
     "device_models": "รุ่นอุปกรณ์",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "โมดูลย่อยบุ๊กมาร์ก",
     "master_bookmark_page": "หน้าบุ๊กมาร์ก",
     "master_organisation": "องค์กรหลัก",
-    "master_organisation_sub_company": "บริษัทลูกขององค์กร",
+    "master_institution_branch": "สาขาของสถาบัน",
     "master_organisation_subsidiary": "บริษัทย่อยขององค์กร",
     "master_organisation_branch": "สาขาองค์กร",
     "master_organisation_color": "สีองค์กร",
@@ -3411,7 +3413,16 @@
     "title": "หัวข้อ",
     "notes": "บันทึก"
   },
+  "p_organisation_holiday": {
+    "holiday": "วันหยุด",
+    "holiday_details": "รายละเอียดวันหยุด",
+    "holiday_date": "วันที่หยุด",
+    "holiday_type": "ประเภทวันหยุด",
+    "title": "หัวข้อ",
+    "notes": "หมายเหตุ"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "บอร์ดประกาศ",
     "notice_details": "รายละเอียดประกาศ",
     "notice_date_time": "วันและเวลาประกาศ",
     "notice_subject": "หัวข้อประกาศ",

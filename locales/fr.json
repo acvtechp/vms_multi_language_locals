@@ -120,6 +120,8 @@
     "devices": "Appareils",
     "admin": "Admin",
     "admins": "Admins",
+    "student": "Étudiant",
+    "students": "Étudiants",
     "device_manufacturers": "Fabricants d'appareils",
     "device_manufacturer": "Fabricant d'appareils",
     "device_models": "Modèles d'appareils",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Sous-module de favoris",
     "master_bookmark_page": "Page de favoris",
     "master_organisation": "Organisation de référence",
-    "master_organisation_sub_company": "Sous-entreprise de l'organisation",
+    "master_institution_branch": "Branche de l'établissement",
     "master_organisation_subsidiary": "Filiale de l'organisation",
     "master_organisation_branch": "Branche de l'organisation",
     "master_organisation_color": "Couleur de l'organisation",
@@ -3411,7 +3413,16 @@
     "title": "Titre",
     "notes": "Notes"
   },
+  "p_organisation_holiday": {
+    "holiday": "Jour férié",
+    "holiday_details": "Détails du jour férié",
+    "holiday_date": "Date du jour férié",
+    "holiday_type": "Type de jour férié",
+    "title": "Titre",
+    "notes": "Remarques"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Panneau d'affichage",
     "notice_details": "Détails de l'avis",
     "notice_date_time": "Date et heure de l'avis",
     "notice_subject": "Objet de l'avis",

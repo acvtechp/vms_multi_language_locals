@@ -120,6 +120,8 @@
     "devices": "ڈیوائسز",
     "admin": "ایڈمن",
     "admins": "ایڈمنز",
+    "student": "طالب علم",
+    "students": "طلبا",
     "device_manufacturers": "ڈیوائس بنانے والے",
     "device_manufacturer": "ڈیوائس بنانے والا",
     "device_models": "ڈیوائس ماڈلز",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "বুকমার্ক سب ماڈیول",
     "master_bookmark_page": "বুকমার্ক صفحہ",
     "master_organisation": "ماسٹر تنظیم",
-    "master_organisation_sub_company": "تنظیم کی ذیلی کمپنی",
+    "master_institution_branch": "ادارے کی شاخ",
     "master_organisation_subsidiary": "تنظیم کی ذیلی کمپنی",
     "master_organisation_branch": "تنظیم کی شاخ",
     "master_organisation_color": "تنظیم کا رنگ",
@@ -3411,7 +3413,16 @@
     "title": "عنوان",
     "notes": "نوٹس"
   },
+  "p_organisation_holiday": {
+    "holiday": "چھٹی",
+    "holiday_details": "چھٹی کی تفصیلات",
+    "holiday_date": "چھٹی کی تاریخ",
+    "holiday_type": "چھٹی کی قسم",
+    "title": "عنوان",
+    "notes": "نوٹس"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "نوٹس بورڈ",
     "notice_details": "نوٹس کی تفصیلات",
     "notice_date_time": "نوٹس کی تاریخ اور وقت",
     "notice_subject": "نوٹس کا موضوع",

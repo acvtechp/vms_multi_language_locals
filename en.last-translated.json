@@ -120,6 +120,8 @@
     "devices": "Devices",
     "admin": "Admin",
     "admins": "Admins",
+    "student": "Student",
+    "students": "Students",
     "device_manufacturers": "Device Manufacturers",
     "device_manufacturer": "Device Manufacturer",
     "device_models": "Device Models",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Bookmark Sub Module",
     "master_bookmark_page": "Bookmark Page",
     "master_organisation": "Master Organisation",
-    "master_organisation_sub_company": "Organisation Sub Company",
+    "master_institution_branch": "Institution Branch",
     "master_organisation_subsidiary": "Organisation Subsidiary",
     "master_organisation_branch": "Organisation Branch",
     "master_organisation_color": "Organisation Color",
@@ -3411,7 +3413,16 @@
     "title": "Title",
     "notes": "Notes"
   },
+  "p_organisation_holiday": {
+    "holiday": "Holiday",
+    "holiday_details": "Holiday Details",
+    "holiday_date": "Holiday Date",
+    "holiday_type": "Holiday Type",
+    "title": "Title",
+    "notes": "Notes"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Notice Board",
     "notice_details": "Notice Details",
     "notice_date_time": "Notice Date Time",
     "notice_subject": "Notice Subject",

@@ -120,6 +120,8 @@
     "devices": "Geräte",
     "admin": "Administrator",
     "admins": "Administratoren",
+    "student": "Schüler",
+    "students": "Schüler",
     "device_manufacturers": "Gerätehersteller",
     "device_manufacturer": "Gerätehersteller",
     "device_models": "Gerätemodelle",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Lesezeichen-Submodul",
     "master_bookmark_page": "Lesezeichen-Seite",
     "master_organisation": "Stammorganisation",
-    "master_organisation_sub_company": "Unternehmensuntergesellschaft",
+    "master_institution_branch": "Institution Zweigstelle",
     "master_organisation_subsidiary": "Unternehmens-Tochtergesellschaft",
     "master_organisation_branch": "Unternehmensniederlassung",
     "master_organisation_color": "Unternehmensfarbe",
@@ -3411,7 +3413,16 @@
     "title": "Titel",
     "notes": "Notizen"
   },
+  "p_organisation_holiday": {
+    "holiday": "Feiertag",
+    "holiday_details": "Feiertagsdetails",
+    "holiday_date": "Feiertagsdatum",
+    "holiday_type": "Feiertagstyp",
+    "title": "Titel",
+    "notes": "Notizen"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Schwarzes Brett",
     "notice_details": "Hinweisdetails",
     "notice_date_time": "Datum und Uhrzeit des Hinweises",
     "notice_subject": "Betreff des Hinweises",

@@ -120,6 +120,8 @@
     "devices": "ഉപകരണങ്ങൾ",
     "admin": "അഡ്മിൻ",
     "admins": "അഡ്മിൻമാർ",
+    "student": "വിദ്യാർത്ഥി",
+    "students": "വിദ്യാർത്ഥികൾ",
     "device_manufacturers": "ഉപകരണ നിർമ്മാതാക്കൾ",
     "device_manufacturer": "ഉപകരണ നിർമ്മാതാവ്",
     "device_models": "ഉപകരണ മോഡലുകൾ",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "ബുക്ക്മാർക്ക് സബ് മൊഡ്യൂൾ",
     "master_bookmark_page": "ബുക്ക്മാർക്ക് പേജ്",
     "master_organisation": "മാസ്റ്റർ സ്ഥാപനം",
-    "master_organisation_sub_company": "സ്ഥാപന ഉപ കമ്പനി",
+    "master_institution_branch": "സ്ഥാപന ശാഖ",
     "master_organisation_subsidiary": "സ്ഥാപന subsidiary",
     "master_organisation_branch": "സ്ഥാപന ശാഖ",
     "master_organisation_color": "സ്ഥാപന നിറം",
@@ -3411,7 +3413,16 @@
     "title": "തലക്കെട്ട്",
     "notes": "കുറിപ്പുകൾ"
   },
+  "p_organisation_holiday": {
+    "holiday": "അവധി",
+    "holiday_details": "അവധി വിവരങ്ങൾ",
+    "holiday_date": "അവധി തീയതി",
+    "holiday_type": "അവധി തരം",
+    "title": "തലക്കെട്ട്",
+    "notes": "കുറിപ്പുകൾ"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "നോട്ടീസ് ബോർഡ്",
     "notice_details": "അറിയിപ്പ് വിശദാംശങ്ങൾ",
     "notice_date_time": "അറിയിപ്പ് തീയതിയും സമയവും",
     "notice_subject": "അറിയിപ്പ് വിഷയം",

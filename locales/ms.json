@@ -120,6 +120,8 @@
     "devices": "Peranti",
     "admin": "Admin",
     "admins": "Admin",
+    "student": "Pelajar",
+    "students": "Pelajar",
     "device_manufacturers": "Pengeluar Peranti",
     "device_manufacturer": "Pengeluar Peranti",
     "device_models": "Model Peranti",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Sub Modul Penanda Buku",
     "master_bookmark_page": "Halaman Penanda Buku",
     "master_organisation": "Organisasi Induk",
-    "master_organisation_sub_company": "Sub Syarikat Organisasi",
+    "master_institution_branch": "Cawangan Institusi",
     "master_organisation_subsidiary": "Anak Syarikat Organisasi",
     "master_organisation_branch": "Cawangan Organisasi",
     "master_organisation_color": "Warna Organisasi",
@@ -3411,7 +3413,16 @@
     "title": "Tajuk",
     "notes": "Nota"
   },
+  "p_organisation_holiday": {
+    "holiday": "Cuti",
+    "holiday_details": "Butiran Cuti",
+    "holiday_date": "Tarikh Cuti",
+    "holiday_type": "Jenis Cuti",
+    "title": "Tajuk",
+    "notes": "Nota"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Papan Kenyataan",
     "notice_details": "Butiran Notis",
     "notice_date_time": "Tarikh Masa Notis",
     "notice_subject": "Subjek Notis",

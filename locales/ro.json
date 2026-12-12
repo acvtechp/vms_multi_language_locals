@@ -120,6 +120,8 @@
     "devices": "Dispozitive",
     "admin": "Administrator",
     "admins": "Administratori",
+    "student": "Elev",
+    "students": "Elevi",
     "device_manufacturers": "Producători de dispozitive",
     "device_manufacturer": "Producător de dispozitive",
     "device_models": "Modele de dispozitive",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Submodul semne de carte",
     "master_bookmark_page": "Pagină semn de carte",
     "master_organisation": "Organizație principală",
-    "master_organisation_sub_company": "Subcompanie organizație",
+    "master_institution_branch": "Filială instituție",
     "master_organisation_subsidiary": "Subsidiară organizație",
     "master_organisation_branch": "Sucursală organizație",
     "master_organisation_color": "Culoare organizație",
@@ -3411,7 +3413,16 @@
     "title": "Titlu",
     "notes": "Note"
   },
+  "p_organisation_holiday": {
+    "holiday": "Vacanță",
+    "holiday_details": "Detalii vacanță",
+    "holiday_date": "Data vacanței",
+    "holiday_type": "Tip vacanță",
+    "title": "Titlu",
+    "notes": "Note"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Panou de anunțuri",
     "notice_details": "Detalii notificare",
     "notice_date_time": "Data și ora notificării",
     "notice_subject": "Subiect notificare",

@@ -120,6 +120,8 @@
     "devices": "Устройства",
     "admin": "Администратор",
     "admins": "Администраторы",
+    "student": "Ученик",
+    "students": "Учащиеся",
     "device_manufacturers": "Производители устройств",
     "device_manufacturer": "Производитель устройства",
     "device_models": "Модели устройств",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Субмодуль закладок",
     "master_bookmark_page": "Страница закладок",
     "master_organisation": "Основная организация",
-    "master_organisation_sub_company": "Дочерняя компания организации",
+    "master_institution_branch": "Филиал учреждения",
     "master_organisation_subsidiary": "Филиал организации",
     "master_organisation_branch": "Отделение организации",
     "master_organisation_color": "Цвет организации",
@@ -3411,7 +3413,16 @@
     "title": "Название",
     "notes": "Примечания"
   },
+  "p_organisation_holiday": {
+    "holiday": "Праздник",
+    "holiday_details": "Детали праздника",
+    "holiday_date": "Дата праздника",
+    "holiday_type": "Тип праздника",
+    "title": "Название",
+    "notes": "Примечания"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Доска объявлений",
     "notice_details": "Детали уведомления",
     "notice_date_time": "Дата и время уведомления",
     "notice_subject": "Тема уведомления",

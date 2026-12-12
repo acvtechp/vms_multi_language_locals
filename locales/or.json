@@ -120,6 +120,8 @@
     "devices": "ଡିଭାଇସ୍‌ଗୁଡ଼ିକ",
     "admin": "ପ୍ରଶାସକ",
     "admins": "ପ୍ରଶାସକମାନେ",
+    "student": "ଛାତ୍ରଛାତ୍ରୀ",
+    "students": "ଛାତ୍ରଛାତ୍ରୀମାନେ",
     "device_manufacturers": "ଡିଭାଇସ୍ ପ୍ରସ୍ତୁତକାରୀ",
     "device_manufacturer": "ଡିଭାଇସ୍ ପ୍ରସ୍ତୁତକାରୀ",
     "device_models": "ଡିଭାଇସ୍ ମଡେଲ୍‌ଗୁଡ଼ିକ",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "ବୁକ୍ମାର୍କ ସବ୍ ମଡ୍ୟୁଲ୍",
     "master_bookmark_page": "ବୁକ୍ମାର୍କ ପୃଷ୍ଠା",
     "master_organisation": "ମାଷ୍ଟର୍ ସଂଗଠନ",
-    "master_organisation_sub_company": "ସଂଗଠନ ସବ୍ କମ୍ପାନୀ",
+    "master_institution_branch": "ାନୁଷ୍ଠାନ ଶାଖା",
     "master_organisation_subsidiary": "ସଂଗଠନ ସହସଂସ୍ଥା",
     "master_organisation_branch": "ସଂଗଠନ ଶାଖା",
     "master_organisation_color": "ସଂଗଠନ ରଙ୍ଗ",
@@ -3411,7 +3413,16 @@
     "title": "ଶୀର୍ଷକ",
     "notes": "ନୋଟ୍"
   },
+  "p_organisation_holiday": {
+    "holiday": "ଛୁଟିଦିନ",
+    "holiday_details": "ଛୁଟିଦିନର ବିବରଣୀ",
+    "holiday_date": "ଛୁଟିଦିନର ତାରିଖ",
+    "holiday_type": "ଛୁଟିଦିନର ପ୍ରକାର",
+    "title": "ଶୀର୍ଷକ",
+    "notes": "ଟିପ୍ପଣୀ"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "ନୋଟିସ୍ ବୋର୍ଡ",
     "notice_details": "ସୂଚନା ବିବରଣୀ",
     "notice_date_time": "ସୂଚନା ତାରିଖ ସମୟ",
     "notice_subject": "ସୂଚନା ବିଷୟ",

@@ -120,6 +120,8 @@
     "devices": "デバイス",
     "admin": "管理者",
     "admins": "管理者",
+    "student": "学生",
+    "students": "学生",
     "device_manufacturers": "デバイスメーカー",
     "device_manufacturer": "デバイスメーカー",
     "device_models": "デバイスモデル",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "ブックマークサブモジュール",
     "master_bookmark_page": "ブックマークページ",
     "master_organisation": "マスター組織",
-    "master_organisation_sub_company": "組織サブ会社",
+    "master_institution_branch": "機関の支店",
     "master_organisation_subsidiary": "組織子会社",
     "master_organisation_branch": "組織支店",
     "master_organisation_color": "組織カラー",
@@ -3411,7 +3413,16 @@
     "title": "タイトル",
     "notes": "メモ"
   },
+  "p_organisation_holiday": {
+    "holiday": "休日",
+    "holiday_details": "休日の詳細",
+    "holiday_date": "休日",
+    "holiday_type": "休日の種類",
+    "title": "タイトル",
+    "notes": "メモ"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "掲示板",
     "notice_details": "通知の詳細",
     "notice_date_time": "通知日時",
     "notice_subject": "通知件名",

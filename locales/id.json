@@ -120,6 +120,8 @@
     "devices": "Perangkat",
     "admin": "Admin",
     "admins": "Admin",
+    "student": "Pelajar",
+    "students": "Pelajar",
     "device_manufacturers": "Produsen Perangkat",
     "device_manufacturer": "Produsen Perangkat",
     "device_models": "Model Perangkat",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Sub Modul Tengara",
     "master_bookmark_page": "Halaman Tengara",
     "master_organisation": "Organisasi Master",
-    "master_organisation_sub_company": "Sub Perusahaan Organisasi",
+    "master_institution_branch": "Cabang Institusi",
     "master_organisation_subsidiary": "Anak Perusahaan Organisasi",
     "master_organisation_branch": "Cabang Organisasi",
     "master_organisation_color": "Warna Organisasi",
@@ -3411,7 +3413,16 @@
     "title": "Judul",
     "notes": "Catatan"
   },
+  "p_organisation_holiday": {
+    "holiday": "Hari Libur",
+    "holiday_details": "Detail Hari Libur",
+    "holiday_date": "Tanggal Hari Libur",
+    "holiday_type": "Jenis Hari Libur",
+    "title": "Judul",
+    "notes": "Catatan"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Papan Pengumuman",
     "notice_details": "Detail Pemberitahuan",
     "notice_date_time": "Tanggal & Waktu Pemberitahuan",
     "notice_subject": "Subjek Pemberitahuan",

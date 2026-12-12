@@ -120,6 +120,8 @@
     "devices": "ಸಾಧನಗಳು",
     "admin": "ನಿರ್ವಾಹಕ",
     "admins": "ನಿರ್ವಾಹಕರು",
+    "student": "विद्याಾರ್ಥಿ",
+    "students": "विद्याಾರ್ಥಿಗಳು",
     "device_manufacturers": "ಸಾಧನ ತಯಾರಕರು",
     "device_manufacturer": "ಸಾಧನ ತಯಾರಕ",
     "device_models": "ಸಾಧನ ಮಾದರಿಗಳು",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "ಬುಕ್‌ಮಾರ್ಕ್ ಉಪ ಮಾಡ್ಯೂಲ್",
     "master_bookmark_page": "ಬುಕ್‌ಮಾರ್ಕ್ ಪುಟ",
     "master_organisation": "ಮಾಸ್ಟರ್ ಸಂಸ್ಥೆ",
-    "master_organisation_sub_company": "ಸಂಸ್ಥೆಯ ಉಪ ಕಂಪನಿ",
+    "master_institution_branch": "ಸಂಸ್ಥೆಯ ಶಾಖೆ",
     "master_organisation_subsidiary": "ಸಂಸ್ಥೆಯ ಅಂಗಸಂಸ್ಥೆ",
     "master_organisation_branch": "ಸಂಸ್ಥೆಯ ಶಾಖೆ",
     "master_organisation_color": "ಸಂಸ್ಥೆಯ ಬಣ್ಣ",
@@ -3411,7 +3413,16 @@
     "title": "ಶೀರ್ಷಿಕೆ",
     "notes": "ಟಿಪ್ಪಣಿಗಳು"
   },
+  "p_organisation_holiday": {
+    "holiday": "ರಜೆ",
+    "holiday_details": "ರಜೆಯ ವಿವರಗಳು",
+    "holiday_date": "ರಜೆಯ ದಿನಾಂಕ",
+    "holiday_type": "ರಜೆಯ ಪ್ರಕಾರ",
+    "title": "ಶೀರ್ಷಿಕೆ",
+    "notes": "ಟಿಪ್ಪಣಿಗಳು"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "ಸೂಚನಾ ಫಲಕ",
     "notice_details": "ಸೂಚನೆ ವಿವರಗಳು",
     "notice_date_time": "ಸೂಚನೆ ದಿನಾಂಕ ಸಮಯ",
     "notice_subject": "ಸೂಚನೆ ವಿಷಯ",

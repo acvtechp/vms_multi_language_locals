@@ -120,6 +120,8 @@
     "devices": "डिवाइस",
     "admin": "एडमिन",
     "admins": "एडमिन",
+    "student": "छात्र",
+    "students": "छात्र",
     "device_manufacturers": "डिवाइस निर्माता",
     "device_manufacturer": "डिवाइस निर्माता",
     "device_models": "डिवाइस मॉडल",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "बुकमार्क उप मॉड्यूल",
     "master_bookmark_page": "बुकमार्क पेज",
     "master_organisation": "मास्टर संगठन",
-    "master_organisation_sub_company": "संगठन उप कंपनी",
+    "master_institution_branch": "संस्थान की शाखा",
     "master_organisation_subsidiary": "संगठन सहायक कंपनी",
     "master_organisation_branch": "संगठन शाखा",
     "master_organisation_color": "संगठन रंग",
@@ -3411,7 +3413,16 @@
     "title": "शीर्षक",
     "notes": "नोट्स"
   },
+  "p_organisation_holiday": {
+    "holiday": "अवकाश",
+    "holiday_details": "अवकाश विवरण",
+    "holiday_date": "अवकाश तिथि",
+    "holiday_type": "अवकाश का प्रकार",
+    "title": "शीर्षक",
+    "notes": "टिप्पणियाँ"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "सूचना पट्ट",
     "notice_details": "सूचना विवरण",
     "notice_date_time": "सूचना दिनांक समय",
     "notice_subject": "सूचना विषय",

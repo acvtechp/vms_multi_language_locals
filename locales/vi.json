@@ -120,6 +120,8 @@
     "devices": "Thiết bị",
     "admin": "Quản trị viên",
     "admins": "Quản trị viên",
+    "student": "Học sinh",
+    "students": "Học sinh",
     "device_manufacturers": "Nhà sản xuất thiết bị",
     "device_manufacturer": "Nhà sản xuất thiết bị",
     "device_models": "Model thiết bị",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Mô-đun con dấu trang",
     "master_bookmark_page": "Trang dấu trang",
     "master_organisation": "Tổ chức gốc",
-    "master_organisation_sub_company": "Công ty con của tổ chức",
+    "master_institution_branch": "Chi nhánh cơ sở",
     "master_organisation_subsidiary": "Công ty trực thuộc tổ chức",
     "master_organisation_branch": "Chi nhánh tổ chức",
     "master_organisation_color": "Màu tổ chức",
@@ -3411,7 +3413,16 @@
     "title": "Tiêu đề",
     "notes": "Ghi chú"
   },
+  "p_organisation_holiday": {
+    "holiday": "Ngày lễ",
+    "holiday_details": "Chi tiết ngày lễ",
+    "holiday_date": "Ngày lễ",
+    "holiday_type": "Loại ngày lễ",
+    "title": "Tiêu đề",
+    "notes": "Ghi chú"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Bảng thông báo",
     "notice_details": "Chi tiết thông báo",
     "notice_date_time": "Ngày giờ thông báo",
     "notice_subject": "Tiêu đề thông báo",

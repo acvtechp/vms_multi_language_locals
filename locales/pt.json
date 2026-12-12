@@ -120,6 +120,8 @@
     "devices": "Dispositivos",
     "admin": "Administrador",
     "admins": "Administradores",
+    "student": "Estudante",
+    "students": "Estudantes",
     "device_manufacturers": "Fabricantes de dispositivos",
     "device_manufacturer": "Fabricante de dispositivos",
     "device_models": "Modelos de dispositivos",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Submódulo de Marcador",
     "master_bookmark_page": "Página de Marcador",
     "master_organisation": "Organização Mestre",
-    "master_organisation_sub_company": "Subempresa da Organização",
+    "master_institution_branch": "Filial da Instituição",
     "master_organisation_subsidiary": "Subsidiária da Organização",
     "master_organisation_branch": "Filial da Organização",
     "master_organisation_color": "Cor da Organização",
@@ -3411,7 +3413,16 @@
     "title": "Título",
     "notes": "Observações"
   },
+  "p_organisation_holiday": {
+    "holiday": "Feriado",
+    "holiday_details": "Detalhes do Feriado",
+    "holiday_date": "Data do Feriado",
+    "holiday_type": "Tipo de Feriado",
+    "title": "Título",
+    "notes": "Notas"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Quadro de Avisos",
     "notice_details": "Detalhes do Aviso",
     "notice_date_time": "Data e Hora do Aviso",
     "notice_subject": "Assunto do Aviso",

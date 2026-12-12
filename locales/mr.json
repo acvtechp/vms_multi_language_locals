@@ -120,6 +120,8 @@
     "devices": "डिव्हाइस",
     "admin": "प्रशासक",
     "admins": "प्रशासक",
+    "student": "विद्यार्थी",
+    "students": "विद्यार्थी",
     "device_manufacturers": "डिव्हाइस उत्पादक",
     "device_manufacturer": "डिव्हाइस उत्पादक",
     "device_models": "डिव्हाइस मॉडेल",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "बुकमार्क उप मॉडुल",
     "master_bookmark_page": "बुकमार्क पृष्ठ",
     "master_organisation": "मास्टर संस्था",
-    "master_organisation_sub_company": "संस्थेची उपकंपनी",
+    "master_institution_branch": "संस्था शाखा",
     "master_organisation_subsidiary": "संस्थेची subsidiary",
     "master_organisation_branch": "संस्थेची शाखा",
     "master_organisation_color": "संस्थेचा रंग",
@@ -3411,7 +3413,16 @@
     "title": "शीर्षक",
     "notes": "नोंदी"
   },
+  "p_organisation_holiday": {
+    "holiday": "सुट्टी",
+    "holiday_details": "सुट्टीचा तपशील",
+    "holiday_date": "सुट्टीची तारीख",
+    "holiday_type": "सुट्टीचा प्रकार",
+    "title": "शीर्षक",
+    "notes": "नोंदी"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "सूचना फलक",
     "notice_details": "सूचना तपशील",
     "notice_date_time": "सूचना तारीख आणि वेळ",
     "notice_subject": "सूचना विषय",

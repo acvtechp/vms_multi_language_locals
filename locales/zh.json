@@ -120,6 +120,8 @@
     "devices": "设备",
     "admin": "管理员",
     "admins": "管理员",
+    "student": "学生",
+    "students": "学生",
     "device_manufacturers": "设备制造商",
     "device_manufacturer": "设备制造商",
     "device_models": "设备型号",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "书签子模块",
     "master_bookmark_page": "书签页面",
     "master_organisation": "主数据组织",
-    "master_organisation_sub_company": "组织子公司",
+    "master_institution_branch": "机构分部",
     "master_organisation_subsidiary": "组织附属公司",
     "master_organisation_branch": "组织分公司",
     "master_organisation_color": "组织颜色",
@@ -3411,7 +3413,16 @@
     "title": "标题",
     "notes": "备注"
   },
+  "p_organisation_holiday": {
+    "holiday": "假期",
+    "holiday_details": "假期详情",
+    "holiday_date": "假期日期",
+    "holiday_type": "假期类型",
+    "title": "标题",
+    "notes": "备注"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "公告栏",
     "notice_details": "通知详情",
     "notice_date_time": "通知日期时间",
     "notice_subject": "通知主题",

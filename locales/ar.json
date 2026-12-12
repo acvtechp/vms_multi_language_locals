@@ -120,6 +120,8 @@
     "devices": "الأجهزة",
     "admin": "الـمسؤول",
     "admins": "الـمسؤولون",
+    "student": "طالب",
+    "students": "طلاب",
     "device_manufacturers": "شركات تصنيع الأجهزة",
     "device_manufacturer": "شركة تصنيع الجهاز",
     "device_models": "طرازات الأجهزة",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "وحدة فرعية للإشارات المرجعية",
     "master_bookmark_page": "صفحة الإشارات المرجعية",
     "master_organisation": "منظمة رئيسية",
-    "master_organisation_sub_company": "شركة فرعية للمنظمة",
+    "master_institution_branch": "فرع المؤسسة",
     "master_organisation_subsidiary": "شركة تابعة للمنظمة",
     "master_organisation_branch": "فرع المنظمة",
     "master_organisation_color": "لون المنظمة",
@@ -3411,7 +3413,16 @@
     "title": "العنوان",
     "notes": "الملاحظات"
   },
+  "p_organisation_holiday": {
+    "holiday": "عطلة",
+    "holiday_details": "تفاصيل العطلة",
+    "holiday_date": "تاريخ العطلة",
+    "holiday_type": "نوع العطلة",
+    "title": "العنوان",
+    "notes": "ملاحظات"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "لوحة الإعلانات",
     "notice_details": "تفاصيل الإشعار",
     "notice_date_time": "تاريخ ووقت الإشعار",
     "notice_subject": "موضوع الإشعار",

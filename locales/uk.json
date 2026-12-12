@@ -120,6 +120,8 @@
     "devices": "Пристрої",
     "admin": "Адміністратор",
     "admins": "Адміністратори",
+    "student": "Студент",
+    "students": "Студенти",
     "device_manufacturers": "Виробники пристроїв",
     "device_manufacturer": "Виробник пристрою",
     "device_models": "Моделі пристроїв",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Підмодуль закладок",
     "master_bookmark_page": "Сторінка закладки",
     "master_organisation": "Основна організація",
-    "master_organisation_sub_company": "Підкомпанія організації",
+    "master_institution_branch": "Філія закладу",
     "master_organisation_subsidiary": "Дочірня компанія організації",
     "master_organisation_branch": "Філія організації",
     "master_organisation_color": "Колір організації",
@@ -3411,7 +3413,16 @@
     "title": "Назва",
     "notes": "Примітки"
   },
+  "p_organisation_holiday": {
+    "holiday": "Вихідний",
+    "holiday_details": "Деталі вихідного",
+    "holiday_date": "Дата вихідного",
+    "holiday_type": "Тип вихідного",
+    "title": "Назва",
+    "notes": "Примітки"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Дошка оголошень",
     "notice_details": "Деталі сповіщення",
     "notice_date_time": "Дата та час сповіщення",
     "notice_subject": "Тема сповіщення",

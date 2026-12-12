@@ -120,6 +120,8 @@
     "devices": "Συσκευές",
     "admin": "Διαχειριστής",
     "admins": "Διαχειριστές",
+    "student": "Μαθητής",
+    "students": "Μαθητές",
     "device_manufacturers": "Κατασκευαστές συσκευών",
     "device_manufacturer": "Κατασκευαστής συσκευής",
     "device_models": "Μοντέλα συσκευών",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Υποενότητα Σελιδοδεικτών",
     "master_bookmark_page": "Σελίδα Σελιδοδεικτών",
     "master_organisation": "Κύριος Οργανισμός",
-    "master_organisation_sub_company": "Υποεταιρεία Οργανισμού",
+    "master_institution_branch": "Παράρτημα Ιδρύματος",
     "master_organisation_subsidiary": "Θυγατρική Οργανισμού",
     "master_organisation_branch": "Υποκατάστημα Οργανισμού",
     "master_organisation_color": "Χρώμα Οργανισμού",
@@ -3411,7 +3413,16 @@
     "title": "Τίτλος",
     "notes": "Σημειώσεις"
   },
+  "p_organisation_holiday": {
+    "holiday": "Αργία",
+    "holiday_details": "Λεπτομέρειες Αργίας",
+    "holiday_date": "Ημερομηνία Αργίας",
+    "holiday_type": "Τύπος Αργίας",
+    "title": "Τίτλος",
+    "notes": "Σημειώσεις"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Πίνακας Ανακοινώσεων",
     "notice_details": "Λεπτομέρειες Ειδοποίησης",
     "notice_date_time": "Ημερομηνία και Ώρα Ειδοποίησης",
     "notice_subject": "Θέμα Ειδοποίησης",

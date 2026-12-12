@@ -120,6 +120,8 @@
     "devices": "ਡਿਵਾਈਸਾਂ",
     "admin": "ਪ੍ਰਸ਼ਾਸਕ",
     "admins": "ਪ੍ਰਸ਼ਾਸਕ",
+    "student": "ਵਿਦਿਆਰਥੀ",
+    "students": "ਵਿਦਿਆਰਥੀ",
     "device_manufacturers": "ਡਿਵਾਈਸ ਨਿਰਮਾਤਾ",
     "device_manufacturer": "ਡਿਵਾਈਸ ਨਿਰਮਾਤਾ",
     "device_models": "ਡਿਵਾਈਸ ਮਾਡਲ",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "ਬੁੱਕਮਾਰਕ ਉਪ ਮੋਡੀਊਲ",
     "master_bookmark_page": "ਬੁੱਕਮਾਰਕ ਪੰਨਾ",
     "master_organisation": "ਮਾਸਟਰ ਸੰਸਥਾ",
-    "master_organisation_sub_company": "ਸੰਸਥਾ ਉਪ ਕੰਪਨੀ",
+    "master_institution_branch": "ਸੰਸਥਾ ਦੀ ਸ਼ਾਖਾ",
     "master_organisation_subsidiary": "ਸੰਸਥਾ ਸਹਾਇਕ ਕੰਪਨੀ",
     "master_organisation_branch": "ਸੰਸਥਾ ਸ਼ਾਖਾ",
     "master_organisation_color": "ਸੰਸਥਾ ਰੰਗ",
@@ -3411,7 +3413,16 @@
     "title": "ਸਿਰਲੇਖ",
     "notes": "ਨੋਟਸ"
   },
+  "p_organisation_holiday": {
+    "holiday": "छुट्टी",
+    "holiday_details": "छुट्टी का विवरण",
+    "holiday_date": "छुट्टी की तारीख",
+    "holiday_type": "छुट्टी का प्रकार",
+    "title": "शीर्षक",
+    "notes": "नोट्स"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "نوٹس بورਡ",
     "notice_details": "ਨੋਟਿਸ ਵੇਰਵੇ",
     "notice_date_time": "ਨੋਟਿਸ ਮਿਤੀ ਅਤੇ ਸਮਾਂ",
     "notice_subject": "ਨੋਟਿਸ ਵਿਸ਼ਾ",

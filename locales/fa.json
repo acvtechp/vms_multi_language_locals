@@ -120,6 +120,8 @@
     "devices": "دستگاه‌ها",
     "admin": "مدیر",
     "admins": "مدیران",
+    "student": "دانش‌آموز",
+    "students": "دانش‌آموزان",
     "device_manufacturers": "سازندگان دستگاه",
     "device_manufacturer": "سازنده دستگاه",
     "device_models": "مدل‌های دستگاه",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "زیرماژول نشانک",
     "master_bookmark_page": "صفحه نشانک",
     "master_organisation": "سازمان مرجع",
-    "master_organisation_sub_company": "زیرشرکت سازمان",
+    "master_institution_branch": "شعبه مؤسسه",
     "master_organisation_subsidiary": "شرکت تابعه سازمان",
     "master_organisation_branch": "شعبه سازمان",
     "master_organisation_color": "رنگ سازمان",
@@ -3411,7 +3413,16 @@
     "title": "عنوان",
     "notes": "یادداشت‌ها"
   },
+  "p_organisation_holiday": {
+    "holiday": "تعطیلی",
+    "holiday_details": "جزئیات تعطیلی",
+    "holiday_date": "تاریخ تعطیلی",
+    "holiday_type": "نوع تعطیلی",
+    "title": "عنوان",
+    "notes": "یادداشت‌ها"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "تابلو اعلانات",
     "notice_details": "جزئیات اطلاعیه",
     "notice_date_time": "تاریخ و زمان اطلاعیه",
     "notice_subject": "موضوع اطلاعیه",

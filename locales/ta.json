@@ -120,6 +120,8 @@
     "devices": "சாதனங்கள்",
     "admin": "நிர்வாகி",
     "admins": "நிர்வாகிகள்",
+    "student": "மாணவர்",
+    "students": "மாணவர்கள்",
     "device_manufacturers": "சாதன தயாரிப்பாளர்கள்",
     "device_manufacturer": "சாதன தயாரிப்பாளர்",
     "device_models": "சாதன மாதிரிகள்",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "புத்தகக்குறி துணை தொகுதி",
     "master_bookmark_page": "புத்தகக்குறி பக்கம்",
     "master_organisation": "மாஸ்டர் அமைப்பு",
-    "master_organisation_sub_company": "அமைப்பு துணை நிறுவனம்",
+    "master_institution_branch": "நிறுவன கிளை",
     "master_organisation_subsidiary": "அமைப்பு துணை நிறுவனம்",
     "master_organisation_branch": "அமைப்பு கிளை",
     "master_organisation_color": "அமைப்பு நிறம்",
@@ -3411,7 +3413,16 @@
     "title": "தலைப்பு",
     "notes": "குறிப்புகள்"
   },
+  "p_organisation_holiday": {
+    "holiday": "விடுமுறை",
+    "holiday_details": "விடுமுறை விவரங்கள்",
+    "holiday_date": "விடுமுறை தேதி",
+    "holiday_type": "விடுமுறை வகை",
+    "title": "தலைப்பு",
+    "notes": "குறிப்புகள்"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "அறிவிப்பு பலகை",
     "notice_details": "அறிவிப்பு விவரங்கள்",
     "notice_date_time": "அறிவிப்பு தேதி நேரம்",
     "notice_subject": "அறிவிப்பு பொருள்",

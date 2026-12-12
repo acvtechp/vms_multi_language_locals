@@ -120,6 +120,8 @@
     "devices": "ડિવાઇસ",
     "admin": "એડમિન",
     "admins": "એડમિન",
+    "student": "વિદ્યાર્થી",
+    "students": "વિદ્યાર્થીઓ",
     "device_manufacturers": "ડિવાઇસ ઉત્પાદકો",
     "device_manufacturer": "ડિવાઇસ ઉત્પાદક",
     "device_models": "ડિવાઇસ મોડલ્સ",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "બુકમાર્ક સબ મોડ્યુલ",
     "master_bookmark_page": "બુકમાર્ક પૃષ્ઠ",
     "master_organisation": "માસ્ટર સંસ્થા",
-    "master_organisation_sub_company": "સંસ્થા સબ કંપની",
+    "master_institution_branch": "સંસ્થાની શાખા",
     "master_organisation_subsidiary": "સંસ્થા પેટાકંપની",
     "master_organisation_branch": "સંસ્થા શાખા",
     "master_organisation_color": "સંસ્થા રંગ",
@@ -3411,7 +3413,16 @@
     "title": "શીર્ષક",
     "notes": "નોંધો"
   },
+  "p_organisation_holiday": {
+    "holiday": "રજા",
+    "holiday_details": "રજાની વિગતો",
+    "holiday_date": "રજાની તારીખ",
+    "holiday_type": "રજાનો પ્રકાર",
+    "title": "શીર્ષક",
+    "notes": "નોંધ"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "સૂચના પત્રક",
     "notice_details": "સૂચના વિગતો",
     "notice_date_time": "સૂચના તારીખ સમય",
     "notice_subject": "સૂચના વિષય",

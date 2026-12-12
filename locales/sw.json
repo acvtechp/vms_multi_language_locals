@@ -120,6 +120,8 @@
     "devices": "Vifaa",
     "admin": "Msimamizi",
     "admins": "Wasimamizi",
+    "student": "Mwanafunzi",
+    "students": "Wanafunzi",
     "device_manufacturers": "Wazalishaji wa Vifaa",
     "device_manufacturer": "Mzalishaji wa Kifaa",
     "device_models": "Mifano ya Vifaa",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "Moduli Ndogo ya Alamisho",
     "master_bookmark_page": "Ukurasa wa Alamisho",
     "master_organisation": "Shirika Kuu",
-    "master_organisation_sub_company": "Kampuni Ndogo ya Shirika",
+    "master_institution_branch": "Tawi la Taasisi",
     "master_organisation_subsidiary": "Kampuni Tanzu ya Shirika",
     "master_organisation_branch": "Tawi la Shirika",
     "master_organisation_color": "Rangi ya Shirika",
@@ -3411,7 +3413,16 @@
     "title": "Kichwa",
     "notes": "Vidokezo"
   },
+  "p_organisation_holiday": {
+    "holiday": "Likizo",
+    "holiday_details": "Maelezo ya Likizo",
+    "holiday_date": "Tarehe ya Likizo",
+    "holiday_type": "Aina ya Likizo",
+    "title": "Kichwa",
+    "notes": "Vidokezo"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "Ubao wa Matangazo",
     "notice_details": "Maelezo ya Taarifa",
     "notice_date_time": "Tarehe na Wakati wa Taarifa",
     "notice_subject": "Mada ya Taarifa",

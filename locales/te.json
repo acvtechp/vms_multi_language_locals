@@ -120,6 +120,8 @@
     "devices": "పరికరాలు",
     "admin": "అడ్మిన్",
     "admins": "అడ్మిన్లు",
+    "student": "విద్యార్థి",
+    "students": "విద్యార్థులు",
     "device_manufacturers": "పరికర తయారీదారులు",
     "device_manufacturer": "పరికర తయారీదారు",
     "device_models": "పరికర మోడల్స్",
@@ -529,7 +531,7 @@
     "master_bookmark_sub_module": "బుక్‌మార్క్ సబ్ మాడ్యూల్",
     "master_bookmark_page": "బుక్‌మార్క్ పేజీ",
     "master_organisation": "మాస్టర్ ఆర్గనైజేషన్",
-    "master_organisation_sub_company": "ఆర్గనైజేషన్ సబ్ కంపెనీ",
+    "master_institution_branch": "సంస్థ బ్రాంచ్",
     "master_organisation_subsidiary": "ఆర్గనైజేషన్ అనుబంధ సంస్థ",
     "master_organisation_branch": "ఆర్గనైజేషన్ బ్రాంచ్",
     "master_organisation_color": "ఆర్గనైజేషన్ రంగు",
@@ -3411,7 +3413,16 @@
     "title": "శీర్షిక",
     "notes": "గమనికలు"
   },
+  "p_organisation_holiday": {
+    "holiday": " సెలవు",
+    "holiday_details": "సెలవు వివరాలు",
+    "holiday_date": "సెలవు తేదీ",
+    "holiday_type": "సెలవు రకం",
+    "title": "శీర్షిక",
+    "notes": "గమనికలు"
+  },
   "p_organisation_notice_board": {
+    "notice_board": "నోటీసు బోర్డు",
     "notice_details": "నోటీసు వివరాలు",
     "notice_date_time": "నోటీసు తేదీ సమయం",
     "notice_subject": "నోటీసు విషయం",
