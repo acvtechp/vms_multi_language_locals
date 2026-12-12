@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Busstop"
   },
-  "p_organisation_calendar": {
-    "calendar": "Kalender",
-    "calendar_details": "Kalenderdetails",
-    "calendar_date": "Kalenderdatum",
-    "holiday_type": "Type vakantie",
-    "title": "Titel",
-    "notes": "Notities"
-  },
   "p_organisation_holiday": {
     "holiday": "Vakantie",
     "holiday_details": "Vakantiedetails",

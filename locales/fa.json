@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "ایستگاه اتوبوس"
   },
-  "p_organisation_calendar": {
-    "calendar": "تقویم",
-    "calendar_details": "جزئیات تقویم",
-    "calendar_date": "تاریخ تقویم",
-    "holiday_type": "نوع تعطیلی",
-    "title": "عنوان",
-    "notes": "یادداشت‌ها"
-  },
   "p_organisation_holiday": {
     "holiday": "تعطیلی",
     "holiday_details": "جزئیات تعطیلی",

@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Hentian Bas"
   },
-  "p_organisation_calendar": {
-    "calendar": "Kalendar",
-    "calendar_details": "Butiran Kalendar",
-    "calendar_date": "Tarikh Kalendar",
-    "holiday_type": "Jenis Cuti",
-    "title": "Tajuk",
-    "notes": "Nota"
-  },
   "p_organisation_holiday": {
     "holiday": "Cuti",
     "holiday_details": "Butiran Cuti",

@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "ബസ് സ്റ്റോപ്പ്"
   },
-  "p_organisation_calendar": {
-    "calendar": "കലണ്ടർ",
-    "calendar_details": "കലണ്ടർ വിശദാംശങ്ങൾ",
-    "calendar_date": "കലണ്ടർ തീയതി",
-    "holiday_type": "അവധി തരം",
-    "title": "തലക്കെട്ട്",
-    "notes": "കുറിപ്പുകൾ"
-  },
   "p_organisation_holiday": {
     "holiday": "അവധി",
     "holiday_details": "അവധി വിവരങ്ങൾ",

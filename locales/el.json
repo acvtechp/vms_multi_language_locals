@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Στάση Λεωφορείου"
   },
-  "p_organisation_calendar": {
-    "calendar": "Ημερολόγιο",
-    "calendar_details": "Λεπτομέρειες Ημερολογίου",
-    "calendar_date": "Ημερομηνία Ημερολογίου",
-    "holiday_type": "Τύπος Αργίας",
-    "title": "Τίτλος",
-    "notes": "Σημειώσεις"
-  },
   "p_organisation_holiday": {
     "holiday": "Αργία",
     "holiday_details": "Λεπτομέρειες Αργίας",

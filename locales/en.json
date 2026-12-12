@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Bus Stop"
   },
-  "p_organisation_calendar": {
-    "calendar": "Calendar",
-    "calendar_details": "Calendar Details",
-    "calendar_date": "Calendar Date",
-    "holiday_type": "Holiday Type",
-    "title": "Title",
-    "notes": "Notes"
-  },
   "p_organisation_holiday": {
     "holiday": "Holiday",
     "holiday_details": "Holiday Details",

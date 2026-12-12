@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "பேருந்து நிறுத்தம்"
   },
-  "p_organisation_calendar": {
-    "calendar": "நாட்காட்டி",
-    "calendar_details": "நாட்காட்டி விவரங்கள்",
-    "calendar_date": "நாட்காட்டி தேதி",
-    "holiday_type": "விடுமுறை வகை",
-    "title": "தலைப்பு",
-    "notes": "குறிப்புகள்"
-  },
   "p_organisation_holiday": {
     "holiday": "விடுமுறை",
     "holiday_details": "விடுமுறை விவரங்கள்",

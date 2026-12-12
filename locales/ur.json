@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "بس اسٹاپ"
   },
-  "p_organisation_calendar": {
-    "calendar": "کیلنڈر",
-    "calendar_details": "کیلنڈر کی تفصیلات",
-    "calendar_date": "کیلنڈر کی تاریخ",
-    "holiday_type": "تعطیل کی قسم",
-    "title": "عنوان",
-    "notes": "نوٹس"
-  },
   "p_organisation_holiday": {
     "holiday": "چھٹی",
     "holiday_details": "چھٹی کی تفصیلات",

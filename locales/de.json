@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Bushaltestelle"
   },
-  "p_organisation_calendar": {
-    "calendar": "Kalender",
-    "calendar_details": "Kalenderdetails",
-    "calendar_date": "Kalenderdatum",
-    "holiday_type": "Feiertagstyp",
-    "title": "Titel",
-    "notes": "Notizen"
-  },
   "p_organisation_holiday": {
     "holiday": "Feiertag",
     "holiday_details": "Feiertagsdetails",

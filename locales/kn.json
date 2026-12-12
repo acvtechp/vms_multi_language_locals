@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "ಬಸ್ ನಿಲ್ದಾಣ"
   },
-  "p_organisation_calendar": {
-    "calendar": "ಕ್ಯಾಲೆಂಡರ್",
-    "calendar_details": "ಕ್ಯಾಲೆಂಡರ್ ವಿವರಗಳು",
-    "calendar_date": "ಕ್ಯಾಲೆಂಡರ್ ದಿನಾಂಕ",
-    "holiday_type": "ರಜೆಯ ಪ್ರಕಾರ",
-    "title": "ಶೀರ್ಷಿಕೆ",
-    "notes": "ಟಿಪ್ಪಣಿಗಳು"
-  },
   "p_organisation_holiday": {
     "holiday": "ರಜೆ",
     "holiday_details": "ರಜೆಯ ವಿವರಗಳು",

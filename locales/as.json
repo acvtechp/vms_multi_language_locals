@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "বাছ ষ্টপ"
   },
-  "p_organisation_calendar": {
-    "calendar": "কেলেণ্ডাৰ",
-    "calendar_details": "কেলেণ্ডাৰৰ বিৱৰণ",
-    "calendar_date": "কেলেণ্ডাৰৰ তাৰিখ",
-    "holiday_type": "ছুটিৰ প্ৰকাৰ",
-    "title": "শীৰ্ষক",
-    "notes": "টোকা"
-  },
   "p_organisation_holiday": {
     "holiday": "ছুটি",
     "holiday_details": "ছুটিৰ বিৱরণ",

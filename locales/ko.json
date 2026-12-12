@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "버스 정류장"
   },
-  "p_organisation_calendar": {
-    "calendar": "캘린더",
-    "calendar_details": "캘린더 상세 정보",
-    "calendar_date": "캘린더 날짜",
-    "holiday_type": "휴일 유형",
-    "title": "제목",
-    "notes": "메모"
-  },
   "p_organisation_holiday": {
     "holiday": "공휴일",
     "holiday_details": "공휴일 상세 정보",

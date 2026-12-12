@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Kituo cha Basi"
   },
-  "p_organisation_calendar": {
-    "calendar": "Kalenda",
-    "calendar_details": "Maelezo ya Kalenda",
-    "calendar_date": "Tarehe ya Kalenda",
-    "holiday_type": "Aina ya Likizo",
-    "title": "Kichwa",
-    "notes": "Vidokezo"
-  },
   "p_organisation_holiday": {
     "holiday": "Likizo",
     "holiday_details": "Maelezo ya Likizo",

@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "ਬੱਸ ਸਟਾਪ"
   },
-  "p_organisation_calendar": {
-    "calendar": "ਕੈਲੰਡਰ",
-    "calendar_details": "ਕੈਲੰਡਰ ਵੇਰਵੇ",
-    "calendar_date": "ਕੈਲੰਡਰ ਮਿਤੀ",
-    "holiday_type": "ਛੁੱਟੀ ਦੀ ਕਿਸਮ",
-    "title": "ਸਿਰਲੇਖ",
-    "notes": "ਨੋਟਸ"
-  },
   "p_organisation_holiday": {
     "holiday": "छुट्टी",
     "holiday_details": "छुट्टी का विवरण",

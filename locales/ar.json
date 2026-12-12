@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "محطة الحافلات"
   },
-  "p_organisation_calendar": {
-    "calendar": "التقويم",
-    "calendar_details": "تفاصيل التقويم",
-    "calendar_date": "تاريخ التقويم",
-    "holiday_type": "نوع العطلة",
-    "title": "العنوان",
-    "notes": "الملاحظات"
-  },
   "p_organisation_holiday": {
     "holiday": "عطلة",
     "holiday_details": "تفاصيل العطلة",

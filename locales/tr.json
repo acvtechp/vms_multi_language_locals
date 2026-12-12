@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Otobüs Durağı"
   },
-  "p_organisation_calendar": {
-    "calendar": "Takvim",
-    "calendar_details": "Takvim Detayları",
-    "calendar_date": "Takvim Tarihi",
-    "holiday_type": "Tatil Türü",
-    "title": "Başlık",
-    "notes": "Notlar"
-  },
   "p_organisation_holiday": {
     "holiday": "Tatil",
     "holiday_details": "Tatil Detayları",

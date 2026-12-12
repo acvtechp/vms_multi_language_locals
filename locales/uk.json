@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Автобусна зупинка"
   },
-  "p_organisation_calendar": {
-    "calendar": "Календар",
-    "calendar_details": "Деталі календаря",
-    "calendar_date": "Дата календаря",
-    "holiday_type": "Тип свята",
-    "title": "Назва",
-    "notes": "Примітки"
-  },
   "p_organisation_holiday": {
     "holiday": "Вихідний",
     "holiday_details": "Деталі вихідного",

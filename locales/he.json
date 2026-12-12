@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "תחנת אוטובוס"
   },
-  "p_organisation_calendar": {
-    "calendar": "לוח שנה",
-    "calendar_details": "פרטי לוח שנה",
-    "calendar_date": "תאריך לוח שנה",
-    "holiday_type": "סוג חג",
-    "title": "כותרת",
-    "notes": "הערות"
-  },
   "p_organisation_holiday": {
     "holiday": "חג",
     "holiday_details": "פרטי חג",

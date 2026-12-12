@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Halte Bus"
   },
-  "p_organisation_calendar": {
-    "calendar": "Kalender",
-    "calendar_details": "Detail Kalender",
-    "calendar_date": "Tanggal Kalender",
-    "holiday_type": "Jenis Hari Libur",
-    "title": "Judul",
-    "notes": "Catatan"
-  },
   "p_organisation_holiday": {
     "holiday": "Hari Libur",
     "holiday_details": "Detail Hari Libur",

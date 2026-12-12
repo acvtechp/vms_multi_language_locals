@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Trạm xe buýt"
   },
-  "p_organisation_calendar": {
-    "calendar": "Lịch",
-    "calendar_details": "Chi tiết lịch",
-    "calendar_date": "Ngày trên lịch",
-    "holiday_type": "Loại ngày lễ",
-    "title": "Tiêu đề",
-    "notes": "Ghi chú"
-  },
   "p_organisation_holiday": {
     "holiday": "Ngày lễ",
     "holiday_details": "Chi tiết ngày lễ",

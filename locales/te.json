@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "బస్సు స్టాప్"
   },
-  "p_organisation_calendar": {
-    "calendar": "క్యాలెండర్",
-    "calendar_details": "క్యాలెండర్ వివరాలు",
-    "calendar_date": "క్యాలెండర్ తేదీ",
-    "holiday_type": "సెలవుదినం రకం",
-    "title": "శీర్షిక",
-    "notes": "గమనికలు"
-  },
   "p_organisation_holiday": {
     "holiday": " సెలవు",
     "holiday_details": "సెలవు వివరాలు",

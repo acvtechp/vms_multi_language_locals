@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "ป้ายรถเมล์"
   },
-  "p_organisation_calendar": {
-    "calendar": "ปฏิทิน",
-    "calendar_details": "รายละเอียดปฏิทิน",
-    "calendar_date": "วันที่ในปฏิทิน",
-    "holiday_type": "ประเภทวันหยุด",
-    "title": "หัวข้อ",
-    "notes": "บันทึก"
-  },
   "p_organisation_holiday": {
     "holiday": "วันหยุด",
     "holiday_details": "รายละเอียดวันหยุด",

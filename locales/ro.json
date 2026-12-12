@@ -3405,14 +3405,6 @@
   "p_bus_stop": {
     "bus_stop": "Stație de autobuz"
   },
-  "p_organisation_calendar": {
-    "calendar": "Calendar",
-    "calendar_details": "Detalii calendar",
-    "calendar_date": "Data calendaristică",
-    "holiday_type": "Tip vacanță",
-    "title": "Titlu",
-    "notes": "Note"
-  },
   "p_organisation_holiday": {
     "holiday": "Vacanță",
     "holiday_details": "Detalii vacanță",
