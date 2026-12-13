@@ -1077,6 +1077,7 @@
     "vehicle_number": "Fahrzeugnummer",
     "vehicle_numbers": "Fahrzeugnummern",
     "vehicle_name": "Fahrzeugname",
+    "service_number": "Servicenummer",
     "vehicle_master": "Fahrzeugstammdaten",
     "vehicle_organisation": "Fahrzeugorganisation",
     "odometer_history": "Kilometerzähler-Historie",

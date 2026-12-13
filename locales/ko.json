@@ -1077,6 +1077,7 @@
     "vehicle_number": "차량 번호",
     "vehicle_numbers": "차량 번호 목록",
     "vehicle_name": "차량 이름",
+    "service_number": "서비스 번호",
     "vehicle_master": "차량 마스터",
     "vehicle_organisation": "차량 조직",
     "odometer_history": "주행 거리계 기록",

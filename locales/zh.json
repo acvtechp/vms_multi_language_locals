@@ -1077,6 +1077,7 @@
     "vehicle_number": "车牌号",
     "vehicle_numbers": "车牌号列表",
     "vehicle_name": "车辆名称",
+    "service_number": "服务号码",
     "vehicle_master": "车辆主数据",
     "vehicle_organisation": "车辆组织",
     "odometer_history": "里程表历史",

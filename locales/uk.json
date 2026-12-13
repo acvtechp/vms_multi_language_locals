@@ -1077,6 +1077,7 @@
     "vehicle_number": "Номер транспортного засобу",
     "vehicle_numbers": "Номери транспортних засобів",
     "vehicle_name": "Назва транспортного засобу",
+    "service_number": "Номер послуги",
     "vehicle_master": "Довідник транспортних засобів",
     "vehicle_organisation": "Організація транспортного засобу",
     "odometer_history": "Історія одометра",

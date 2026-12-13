@@ -1077,6 +1077,7 @@
     "vehicle_number": "車両番号",
     "vehicle_numbers": "車両番号",
     "vehicle_name": "車両名",
+    "service_number": "サービス番号",
     "vehicle_master": "車両マスター",
     "vehicle_organisation": "車両組織",
     "odometer_history": "オドメーター履歴",

@@ -1077,6 +1077,7 @@
     "vehicle_number": "Numéro du véhicule",
     "vehicle_numbers": "Numéros des véhicules",
     "vehicle_name": "Nom du véhicule",
+    "service_number": "Numéro de service",
     "vehicle_master": "Maître des véhicules",
     "vehicle_organisation": "Organisation du véhicule",
     "odometer_history": "Historique du compteur kilométrique",

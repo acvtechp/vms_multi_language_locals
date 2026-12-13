@@ -1077,6 +1077,7 @@
     "vehicle_number": "Numer rejestracyjny pojazdu",
     "vehicle_numbers": "Numery rejestracyjne pojazdów",
     "vehicle_name": "Nazwa pojazdu",
+    "service_number": "Numer usługi",
     "vehicle_master": "Główny rejestr pojazdów",
     "vehicle_organisation": "Organizacja pojazdu",
     "odometer_history": "Historia drogomierza",

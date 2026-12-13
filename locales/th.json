@@ -1077,6 +1077,7 @@
     "vehicle_number": "หมายเลขยานพาหนะ",
     "vehicle_numbers": "หมายเลขยานพาหนะ",
     "vehicle_name": "ชื่อยานพาหนะ",
+    "service_number": "หมายเลขบริการ",
     "vehicle_master": "มาสเตอร์ยานพาหนะ",
     "vehicle_organisation": "องค์กรยานพาหนะ",
     "odometer_history": "ประวัติมาตรวัดระยะทาง",

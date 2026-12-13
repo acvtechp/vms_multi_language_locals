@@ -1077,6 +1077,7 @@
     "vehicle_number": "شماره پلاک وسیله نقلیه",
     "vehicle_numbers": "شماره‌های پلاک وسیله نقلیه",
     "vehicle_name": "نام وسیله نقلیه",
+    "service_number": "شماره خدمات",
     "vehicle_master": "اطلاعات پایه وسیله نقلیه",
     "vehicle_organisation": "سازمان وسیله نقلیه",
     "odometer_history": "تاریخچه کیلومترشمار",
