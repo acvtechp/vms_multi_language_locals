@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Gestionați inventarul de piese de schimb și mișcările stocului",
     "transport_management": "Managementul Transportului"
   },
+  "menu_finance": {
+    "finance_management": "Managementul finanțelor",
+    "finance_dashboard": "Tablou de bord financiar"
+  },
   "menu_trips": {
     "main_module": "Modulul principal",
     "trips_menu": "Meniu curse",

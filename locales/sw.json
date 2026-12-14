@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Dhibiti hesabu ya vipuri na mienendo ya hisa",
     "transport_management": "Usimamizi wa Usafiri"
   },
+  "menu_finance": {
+    "finance_management": "Usimamizi wa Fedha",
+    "finance_dashboard": "Dashibodi ya Fedha"
+  },
   "menu_trips": {
     "main_module": "Moduli Kuu",
     "trips_menu": "Menyu ya Safari",

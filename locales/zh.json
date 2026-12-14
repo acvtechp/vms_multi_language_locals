@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "管理备件库存和库存流转",
     "transport_management": "运输管理"
   },
+  "menu_finance": {
+    "finance_management": "财务管理",
+    "finance_dashboard": "财务仪表盘"
+  },
   "menu_trips": {
     "main_module": "主模块",
     "trips_menu": "行程菜单",

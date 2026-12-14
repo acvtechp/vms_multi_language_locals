@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "จัดการสินค้าคงคลังอะไหล่และการเคลื่อนย้ายสต็อก",
     "transport_management": "การจัดการการขนส่ง"
   },
+  "menu_finance": {
+    "finance_management": "การจัดการการเงิน",
+    "finance_dashboard": "แดชบอร์ดการเงิน"
+  },
   "menu_trips": {
     "main_module": "โมดูลหลัก",
     "trips_menu": "เมนูทริป",

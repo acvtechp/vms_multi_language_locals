@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Управление запасами запасных частей и движением запасов",
     "transport_management": "Управление транспортом"
   },
+  "menu_finance": {
+    "finance_management": "Управление финансами",
+    "finance_dashboard": "Финансовая панель"
+  },
   "menu_trips": {
     "main_module": "Основной модуль",
     "trips_menu": "Меню поездок",

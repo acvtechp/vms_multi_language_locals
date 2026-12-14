@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "ניהול מלאי חלקי חילוף ותנועות מלאי",
     "transport_management": "ניהול תחבורה"
   },
+  "menu_finance": {
+    "finance_management": "ניהול פיננסי",
+    "finance_dashboard": "לוח בקרה פיננסי"
+  },
   "menu_trips": {
     "main_module": "מודול ראשי",
     "trips_menu": "תפריט נסיעות",

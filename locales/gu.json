@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "સ્પેર પાર્ટ્સ ઇન્વેન્ટરી અને સ્ટોક હલનચલનનું સંચાલન કરો",
     "transport_management": "પરિવહન સંચાલન"
   },
+  "menu_finance": {
+    "finance_management": "નાણાકીય સંચાલન",
+    "finance_dashboard": "નાણાકીય ડેશબોર્ડ"
+  },
   "menu_trips": {
     "main_module": "મુખ્ય મોડ્યુલ",
     "trips_menu": "ટ્રિપ્સ મેનુ",

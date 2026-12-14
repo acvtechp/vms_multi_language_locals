@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "స్పేర్ పార్ట్స్ ఇన్వెంటరీ మరియు స్టాక్ కదలికలను నిర్వహించండి",
     "transport_management": "రవాణా నిర్వహణ"
   },
+  "menu_finance": {
+    "finance_management": "ఫైనాన్స్ మేనేజ్‌మెంట్",
+    "finance_dashboard": "ఫైనాన్స్ డాష్‌బోర్డ్"
+  },
   "menu_trips": {
     "main_module": "ప్రధాన మాడ్యూల్",
     "trips_menu": "ట్రిప్స్ మెను",

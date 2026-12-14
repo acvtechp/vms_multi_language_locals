@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Ersatzteillager und Bestandsbewegungen verwalten",
     "transport_management": "Transportmanagement"
   },
+  "menu_finance": {
+    "finance_management": "Finanzmanagement",
+    "finance_dashboard": "Finanz-Dashboard"
+  },
   "menu_trips": {
     "main_module": "Hauptmodul",
     "trips_menu": "Fahrten-Menü",

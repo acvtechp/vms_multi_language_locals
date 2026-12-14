@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Urus inventori alat ganti dan pergerakan stok",
     "transport_management": "Pengurusan Pengangkutan"
   },
+  "menu_finance": {
+    "finance_management": "Pengurusan Kewangan",
+    "finance_dashboard": "Papan Pemuka Kewangan"
+  },
   "menu_trips": {
     "main_module": "Modul Utama",
     "trips_menu": "Menu Perjalanan",

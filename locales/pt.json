@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Gerir inventário de peças de reposição e movimentos de stock",
     "transport_management": "Gestão de Transporte"
   },
+  "menu_finance": {
+    "finance_management": "Gestão Financeira",
+    "finance_dashboard": "Painel Financeiro"
+  },
   "menu_trips": {
     "main_module": "Módulo Principal",
     "trips_menu": "Menu de Viagens",

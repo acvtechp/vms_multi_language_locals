@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "உப்பு பாகங்கள் சரக்கு மற்றும் பங்கு இயக்கங்களை நிர்வகிக்கவும்",
     "transport_management": "போக்குவரத்து மேலாண்மை"
   },
+  "menu_finance": {
+    "finance_management": "நிதி மேலாண்மை",
+    "finance_dashboard": "நிதி டாஷ்போர்டு"
+  },
   "menu_trips": {
     "main_module": "முதன்மை தொகுதி",
     "trips_menu": "பயணங்கள் மெனு",

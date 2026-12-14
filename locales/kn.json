@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "ಬಿಡಿಭಾಗಗಳ ದಾಸ್ತಾನು ಮತ್ತು ಸ್ಟಾಕ್ ಚಲನೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
     "transport_management": "ಸಾರಿಗೆ ನಿರ್ವಹಣೆ"
   },
+  "menu_finance": {
+    "finance_management": "ಹಣಕಾಸು ನಿರ್ವಹಣೆ",
+    "finance_dashboard": "ಹಣಕಾಸು ಡ್ಯಾಶ್‌ಬೋರ್ಡ್"
+  },
   "menu_trips": {
     "main_module": "ಮುಖ್ಯ ಮಾಡ್ಯೂಲ್",
     "trips_menu": "ಪ್ರಯಾಣ ಮೆನು",

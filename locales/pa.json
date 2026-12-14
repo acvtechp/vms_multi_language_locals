@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "ਸਪੇਅਰ ਪਾਰਟਸ ਦੀ ਵਸਤੂ ਸੂਚੀ ਅਤੇ ਸਟਾਕ ਦੀ ਆਵਾਜਾਈ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
     "transport_management": "ਟਰਾਂਸਪੋਰਟ ਪ੍ਰਬੰਧਨ"
   },
+  "menu_finance": {
+    "finance_management": "ਵਿੱਤ ਪ੍ਰਬੰਧਨ",
+    "finance_dashboard": "ਵਿੱਤ ਡੈਸ਼ਬੋਰਡ"
+  },
   "menu_trips": {
     "main_module": "ਮੁੱਖ ਮੋਡੀਊਲ",
     "trips_menu": "ਯਾਤਰਾ ਮੀਨੂ",

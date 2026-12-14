@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Kelola inventaris suku cadang dan pergerakan stok",
     "transport_management": "Manajemen Transportasi"
   },
+  "menu_finance": {
+    "finance_management": "Manajemen Keuangan",
+    "finance_dashboard": "Dasbor Keuangan"
+  },
   "menu_trips": {
     "main_module": "Modul Utama",
     "trips_menu": "Menu Perjalanan",

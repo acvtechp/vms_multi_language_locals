@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "اسپیئر پارٹس کی انوینٹری اور اسٹاک کی نقل و حرکت کا انتظام کریں",
     "transport_management": "نقل و حمل کا انتظام"
   },
+  "menu_finance": {
+    "finance_management": "فنانس مینجمنٹ",
+    "finance_dashboard": "فنانس ڈیش بورڈ"
+  },
   "menu_trips": {
     "main_module": "مین ماڈیول",
     "trips_menu": "ٹرپس مینو",

@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Quản lý kho phụ tùng và luân chuyển hàng tồn kho",
     "transport_management": "Quản lý Vận tải"
   },
+  "menu_finance": {
+    "finance_management": "Quản lý tài chính",
+    "finance_dashboard": "Bảng điều khiển tài chính"
+  },
   "menu_trips": {
     "main_module": "Mô-đun chính",
     "trips_menu": "Menu chuyến đi",

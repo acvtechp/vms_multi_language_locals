@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Yedek parça envanterini ve stok hareketlerini yönetin",
     "transport_management": "Ulaşım Yönetimi"
   },
+  "menu_finance": {
+    "finance_management": "Finans Yönetimi",
+    "finance_dashboard": "Finans Panosu"
+  },
   "menu_trips": {
     "main_module": "Ana Modül",
     "trips_menu": "Seferler Menüsü",

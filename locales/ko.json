@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "예비 부품 재고 및 재고 이동 관리",
     "transport_management": "운송 관리"
   },
+  "menu_finance": {
+    "finance_management": "재정 관리",
+    "finance_dashboard": "재정 대시보드"
+  },
   "menu_trips": {
     "main_module": "주요 모듈",
     "trips_menu": "운행 메뉴",

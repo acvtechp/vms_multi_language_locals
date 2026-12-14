@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Zarządzaj zapasami części zamiennych i ruchem magazynowym",
     "transport_management": "Zarządzanie transportem"
   },
+  "menu_finance": {
+    "finance_management": "Zarządzanie finansami",
+    "finance_dashboard": "Pulpit finansowy"
+  },
   "menu_trips": {
     "main_module": "Moduł główny",
     "trips_menu": "Menu podróży",

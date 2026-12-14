@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "স্পেয়াৰ পাৰ্টছৰ ইনভেণ্টৰী আৰু ষ্টক চলাচল পৰিচালনা কৰক",
     "transport_management": "পৰিবহণ ব্যৱস্থাপনা"
   },
+  "menu_finance": {
+    "finance_management": "বিত্ত ব্যৱস্থাপনা",
+    "finance_dashboard": "বিত্তীয় ডেচব'ৰ্ড"
+  },
   "menu_trips": {
     "main_module": "মুখ্য মডিউল",
     "trips_menu": "যাত্ৰা মেনু",

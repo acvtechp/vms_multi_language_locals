@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Manage spare parts inventory and stock movements",
     "transport_management": "Transport Management"
   },
+  "menu_finance": {
+    "finance_management": "Finance Management",
+    "finance_dashboard": "Finance Dashboard"
+  },
   "menu_trips": {
     "main_module": "Main Module",
     "trips_menu": "Trips Menu",

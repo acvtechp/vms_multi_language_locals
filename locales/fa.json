@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "مدیریت موجودی قطعات یدکی و جابجایی انبار",
     "transport_management": "مدیریت حمل و نقل"
   },
+  "menu_finance": {
+    "finance_management": "مدیریت مالی",
+    "finance_dashboard": "داشبورد مالی"
+  },
   "menu_trips": {
     "main_module": "ماژول اصلی",
     "trips_menu": "منوی سفرها",

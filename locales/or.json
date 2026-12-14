@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "ଖାଲି ଅଂଶ ଇନଭେଣ୍ଟ୍ରି ଏବଂ ଷ୍ଟକ୍ ଚଳପ୍ରଚଳ ପରିଚାଳନା କରନ୍ତୁ",
     "transport_management": "ପରିବହନ ପରିଚାଳନା"
   },
+  "menu_finance": {
+    "finance_management": "ଅର୍ଥ ପରିଚାଳନା",
+    "finance_dashboard": "ଅର୍ଥ ଡ୍ୟାସବୋର୍ଡ"
+  },
   "menu_trips": {
     "main_module": "ମୁଖ୍ୟ ମଡ୍ୟୁଲ୍",
     "trips_menu": "ଯାତ୍ରା ମେନୁ",

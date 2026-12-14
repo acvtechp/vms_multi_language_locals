@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Beheer de voorraad reserveonderdelen en voorraadbewegingen",
     "transport_management": "Transportbeheer"
   },
+  "menu_finance": {
+    "finance_management": "Financieel beheer",
+    "finance_dashboard": "Financieel dashboard"
+  },
   "menu_trips": {
     "main_module": "Hoofdmodule",
     "trips_menu": "Rittenmenu",

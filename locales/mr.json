@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "सुटे भाग इन्व्हेंटरी आणि स्टॉक हालचाली व्यवस्थापित करा",
     "transport_management": "वाहतूक व्यवस्थापन"
   },
+  "menu_finance": {
+    "finance_management": "वित्त व्यवस्थापन",
+    "finance_dashboard": "वित्त डॅशबोर्ड"
+  },
   "menu_trips": {
     "main_module": "मुख्य मॉड्युल",
     "trips_menu": "ट्रिप मेनू",

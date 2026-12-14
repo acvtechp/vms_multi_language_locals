@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "إدارة مخزون قطع الغيار وحركات المخزون",
     "transport_management": "إدارة النقل"
   },
+  "menu_finance": {
+    "finance_management": "إدارة الشؤون المالية",
+    "finance_dashboard": "لوحة تحكم الشؤون المالية"
+  },
   "menu_trips": {
     "main_module": "الوحدة الرئيسية",
     "trips_menu": "قائمة الرحلات",

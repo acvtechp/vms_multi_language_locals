@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "Διαχείριση αποθέματος ανταλλακτικών και κινήσεων αποθήκης",
     "transport_management": "Διαχείριση Μεταφορών"
   },
+  "menu_finance": {
+    "finance_management": "Διαχείριση Οικονομικών",
+    "finance_dashboard": "Πίνακας Ελέγχου Οικονομικών"
+  },
   "menu_trips": {
     "main_module": "Κύρια Ενότητα",
     "trips_menu": "Μενού Ταξιδιών",

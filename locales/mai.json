@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "स्पेयर पार्ट्स इन्वेंट्री और स्टॉक की आवाजाही का प्रबंधन करें",
     "transport_management": "यातायात प्रबंधन"
   },
+  "menu_finance": {
+    "finance_management": "वित्त प्रबंधन",
+    "finance_dashboard": "वित्त डैशबोर्ड"
+  },
   "menu_trips": {
     "main_module": "मुख्य मॉड्यूल",
     "trips_menu": "ट्रिप मेनू",

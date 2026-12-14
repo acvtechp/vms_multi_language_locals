@@ -873,6 +873,10 @@
     "spare_parts_management_desc": "സ്പെയർ പാർട്സ് ഇൻവെന്ററിയും സ്റ്റോക്ക് നീക്കങ്ങളും കൈകാര്യം ചെയ്യുക",
     "transport_management": "ഗoത ഗamagement"
   },
+  "menu_finance": {
+    "finance_management": "ധനകാര്യ മാനേജ്മെന്റ്",
+    "finance_dashboard": "ധനകാര്യ ഡാഷ്‌ബോർഡ്"
+  },
   "menu_trips": {
     "main_module": "പ്രധാന മൊഡ്യൂൾ",
     "trips_menu": "ട്രിപ്പ് മെനു",
