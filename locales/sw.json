@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "Nambari ya Ufuatiliaji",
     "device_identifier": "Kitambulisho cha Kifaa",
+    "dashcam_device_identifier": "Kitambulisho cha Kifaa cha Dashcam",
     "traccar_protocol": "Itifaki ya Traccar",
     "protocol": "Itifaki",
     "api_details": "Maelezo ya API",

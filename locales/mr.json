@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "अनुक्रमांक",
     "device_identifier": "डिव्हाइस ओळखकर्ता",
+    "dashcam_device_identifier": "डॅशकॅम डिव्हाइस अभिज्ञापक",
     "traccar_protocol": "ट्रॅकर प्रोटोकॉल",
     "protocol": "प्रोटोकॉल",
     "api_details": "API तपशील",

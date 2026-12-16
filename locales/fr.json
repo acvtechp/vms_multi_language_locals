@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "Numéro de série",
     "device_identifier": "Identifiant de l'appareil",
+    "dashcam_device_identifier": "Identifiant du dispositif Dashcam",
     "traccar_protocol": "Protocole Traccar",
     "protocol": "Protocole",
     "api_details": "Détails API",

@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "ಕ್ರಮ ಸಂಖ್ಯೆ",
     "device_identifier": "ಸಾಧನ ಗುರುತಿಸುವಿಕೆ",
+    "dashcam_device_identifier": "ಡ್ಯಾಶ್‌ಕ್ಯಾಮ್ ಸಾಧನ ಗುರುತಿಸುವಿಕೆ",
     "traccar_protocol": "ಟ್ರಾಕಾರ್ ಪ್ರೋಟೋಕಾಲ್",
     "protocol": "ಪ್ರೋಟೋಕಾಲ್",
     "api_details": "API ವಿವರಗಳು",

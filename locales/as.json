@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "ক্ৰমিক নম্বৰ",
     "device_identifier": "যন্ত্ৰ পৰিচায়ক",
+    "dashcam_device_identifier": "ডাচকেম ডিভাইচ চিনাক্তকাৰী",
     "traccar_protocol": "ট্ৰাকাৰ প্ৰট’কল",
     "protocol": "প্ৰট’কল",
     "api_details": "এপিআই বিৱৰণ",

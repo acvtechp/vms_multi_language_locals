@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "സീരിയൽ നമ്പർ",
     "device_identifier": "ഡിവൈസ് ഐഡന്റിഫയർ",
+    "dashcam_device_identifier": "ഡാഷ്‌ക്യാം ഉപകരണ ഐഡന്റിഫയർ",
     "traccar_protocol": "ട്രാക്കാർ പ്രോട്ടോക്കോൾ",
     "protocol": "പ്രോട്ടോക്കോൾ",
     "api_details": "എപിഐ വിവരങ്ങൾ",

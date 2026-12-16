@@ -1234,6 +1234,7 @@
   "p_vehicle_gps_details": {
     "serial_no": "Số sê-ri",
     "device_identifier": "Mã định danh thiết bị",
+    "dashcam_device_identifier": "Mã nhận diện thiết bị Camera hành trình",
     "traccar_protocol": "Giao thức Traccar",
     "protocol": "Giao thức",
     "api_details": "Chi tiết API",
