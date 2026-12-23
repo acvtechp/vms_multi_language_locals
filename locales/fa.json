@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "سازماندهی ترم‌ها برای برنامه‌های حمل‌ونقل",
     "master_bus_class_desc": "تخصیص کلاس‌ها برای نقشه‌برداری حمل‌ونقل دانش‌آموزان",
     "master_bus_section_desc": "مدیریت بخش‌ها برای گروه‌بندی دانش‌آموزان بر اساس مسیر",
-    "master_bus_guradain_relationship_desc": "تعریف روابط بین دانش‌آموزان و سرپرستان",
+    "master_bus_guardian_relationship_desc": "تعریف روابط بین دانش‌آموزان و سرپرستان",
     "master_device_manufacturer_desc": "مدیریت و پیکربندی سازندگان دستگاه و جزئیات آن‌ها",
     "master_device_model_desc": "تعریف و نگهداری مدل‌های دستگاه مرتبط با سازندگان",
     "master_device_type_desc": "دسته‌بندی و کنترل انواع دستگاه‌ها در سیستم",

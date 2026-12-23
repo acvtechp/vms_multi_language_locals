@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Panga mihula kwa ajili ya ratiba za usafiri",
     "master_bus_class_desc": "Weka madarasa kwa ajili ya ramani ya usafiri wa wanafunzi",
     "master_bus_section_desc": "Dhibiti sehemu za upangaji wa wanafunzi kulingana na njia",
-    "master_bus_guradain_relationship_desc": "Fafanua uhusiano kati ya wanafunzi na walezi",
+    "master_bus_guardian_relationship_desc": "Fafanua mahusiano kati ya wanafunzi na walezi",
     "master_device_manufacturer_desc": "Dhibiti na sanidi wazalishaji wa vifaa na maelezo yao",
     "master_device_model_desc": "Fafanua na udumishe miundo ya vifaa iliyounganishwa na wazalishaji",
     "master_device_type_desc": "Panga na udhibiti aina za vifaa kwenye mfumo",

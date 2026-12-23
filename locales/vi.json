@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Tổ chức học kỳ cho lịch trình vận chuyển",
     "master_bus_class_desc": "Phân công lớp học để ánh xạ phương tiện di chuyển của học sinh",
     "master_bus_section_desc": "Quản lý các phần để nhóm học sinh theo tuyến đường",
-    "master_bus_guradain_relationship_desc": "Xác định mối quan hệ giữa học sinh và người giám hộ",
+    "master_bus_guardian_relationship_desc": "Xác định mối quan hệ giữa học sinh và người giám hộ",
     "master_device_manufacturer_desc": "Quản lý và cấu hình nhà sản xuất thiết bị cùng chi tiết của họ",
     "master_device_model_desc": "Xác định và duy trì các kiểu máy thiết bị được liên kết với nhà sản xuất",
     "master_device_type_desc": "Phân loại và kiểm soát các loại thiết bị trong hệ thống",

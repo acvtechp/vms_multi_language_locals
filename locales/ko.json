@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "운송 일정을 위한 학기 구성",
     "master_bus_class_desc": "학생 교통 매핑을 위한 학급 배정",
     "master_bus_section_desc": "노선별 학생 그룹화를 위한 분반 관리",
-    "master_bus_guradain_relationship_desc": "학생과 보호자 간의 관계 정의",
+    "master_bus_guardian_relationship_desc": "학생과 보호자 간의 관계 정의",
     "master_device_manufacturer_desc": "장치 제조업체 및 해당 세부 정보 관리 및 구성",
     "master_device_model_desc": "제조업체와 연결된 장치 모델 정의 및 유지 관리",
     "master_device_type_desc": "시스템 내 장치 유형 분류 및 제어",

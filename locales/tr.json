@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Ulaşım programları için dönemleri düzenleyin",
     "master_bus_class_desc": "Öğrenci ulaşımı eşleştirmesi için sınıfları atayın",
     "master_bus_section_desc": "Güzergaha göre öğrenci gruplandırması için şubeleri yönetin",
-    "master_bus_guradain_relationship_desc": "Öğrenciler ve veliler arasındaki ilişkileri tanımlayın",
+    "master_bus_guardian_relationship_desc": "Öğrenciler ve veliler arasındaki ilişkileri tanımlayın",
     "master_device_manufacturer_desc": "Cihaz üreticilerini ve ayrıntılarını yönetin ve yapılandırın",
     "master_device_model_desc": "Üreticilere bağlı cihaz modellerini tanımlayın ve koruyun",
     "master_device_type_desc": "Sistemdeki cihaz türlerini kategorize edin ve kontrol edin",

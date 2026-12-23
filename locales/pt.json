@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Organizar semestres para cronogramas de transporte",
     "master_bus_class_desc": "Atribuir turmas para mapeamento de transporte de estudantes",
     "master_bus_section_desc": "Gerenciar seções para agrupamento de estudantes por rota",
-    "master_bus_guradain_relationship_desc": "Definir relações entre alunos e responsáveis",
+    "master_bus_guardian_relationship_desc": "Definir relacionamentos entre alunos e responsáveis",
     "master_device_manufacturer_desc": "Gerenciar e configurar fabricantes de dispositivos e seus detalhes",
     "master_device_model_desc": "Definir e manter modelos de dispositivos vinculados aos fabricantes",
     "master_device_type_desc": "Categorizar e controlar os tipos de dispositivos no sistema",

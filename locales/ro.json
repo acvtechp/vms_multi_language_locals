@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Organizați semestrele pentru orarele de transport",
     "master_bus_class_desc": "Alocați clase pentru cartografierea transportului elevilor",
     "master_bus_section_desc": "Gestionați secțiunile pentru gruparea elevilor pe rute",
-    "master_bus_guradain_relationship_desc": "Definiți relațiile dintre elevi și tutori",
+    "master_bus_guardian_relationship_desc": "Definiți relațiile dintre elevi și tutori",
     "master_device_manufacturer_desc": "Gestionați și configurați producătorii de dispozitive și detaliile acestora",
     "master_device_model_desc": "Definiți și mențineți modelele de dispozitive legate de producători",
     "master_device_type_desc": "Categorizați și controlați tipurile de dispozitive din sistem",

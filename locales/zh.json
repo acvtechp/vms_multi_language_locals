@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "组织交通时刻表的学期",
     "master_bus_class_desc": "分配学生交通映射的班级",
     "master_bus_section_desc": "按路线管理学生分组的学段",
-    "master_bus_guradain_relationship_desc": "定义学生与监护人之间的关系",
+    "master_bus_guardian_relationship_desc": "定义学生与监护人之间的关系",
     "master_device_manufacturer_desc": "管理和配置设备制造商及其详细信息",
     "master_device_model_desc": "定义和维护与制造商关联的设备型号",
     "master_device_type_desc": "对系统中的设备类型进行分类和控制",

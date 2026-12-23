@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Semesters organiseren voor transportschema's",
     "master_bus_class_desc": "Klassen toewijzen voor studententransporttoewijzing",
     "master_bus_section_desc": "Secties beheren voor routematige studentengroepering",
-    "master_bus_guradain_relationship_desc": "Relaties definiëren tussen studenten en voogden",
+    "master_bus_guardian_relationship_desc": "Definieer relaties tussen studenten en voogden",
     "master_device_manufacturer_desc": "Apparaatfabrikanten en hun details beheren en configureren",
     "master_device_model_desc": "Apparaatmodellen gedefinieerd en onderhouden gekoppeld aan fabrikanten",
     "master_device_type_desc": "De soorten apparaten in het systeem categoriseren en beheren",

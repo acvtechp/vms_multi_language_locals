@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "ארגון סמסטרים עבור לוחות זמנים של תחבורה",
     "master_bus_class_desc": "הקצאת כיתות למיפוי תחבורת תלמידים",
     "master_bus_section_desc": "ניהול מדורים עבור קיבוץ תלמידים לפי מסלול",
-    "master_bus_guradain_relationship_desc": "הגדרת קשרים בין תלמידים לאפוטרופוסים",
+    "master_bus_guardian_relationship_desc": "הגדרת קשרים בין תלמידים לאפוטרופוסים",
     "master_device_manufacturer_desc": "ניהול והגדרה של יצרני מכשירים והפרטים שלהם",
     "master_device_model_desc": "הדגרה ותחזוקה של דגמי מכשירים המקושרים ליצרנים",
     "master_device_type_desc": "סיווג ובקרה של סוגי המכשירים במערכת",

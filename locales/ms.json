@@ -605,7 +605,7 @@
     "master_bus_semester_desc": "Susun semester untuk jadual pengangkutan",
     "master_bus_class_desc": "Tetapkan kelas untuk pemetaan pengangkutan pelajar",
     "master_bus_section_desc": "Urus seksyen untuk pengumpulan pelajar mengikut laluan",
-    "master_bus_guradain_relationship_desc": "Tentukan hubungan antara pelajar dan penjaga",
+    "master_bus_guardian_relationship_desc": "Tentukan hubungan antara pelajar dan penjaga",
     "master_device_manufacturer_desc": "Urus dan konfigurasikan pengeluar peranti berserta butiran mereka",
     "master_device_model_desc": "Tentukan dan kekalkan model peranti yang dipautkan kepada pengeluar",
     "master_device_type_desc": "Kategorikan dan kawal jenis peranti dalam sistem",
