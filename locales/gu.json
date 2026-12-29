@@ -2329,6 +2329,7 @@
     "stop_name": "સ્ટોપ નામ",
     "stop_type": "સ્ટોપ પ્રકાર",
     "stop_description": "સ્ટોપ વર્ણન",
+    "stop_route_types": "રૂટના પ્રકારો અટકાવો",
     "geofence_details": "જીઓફન્સ વિગતો",
     "basic_details": "મૂળભૂત વિગતો"
   },

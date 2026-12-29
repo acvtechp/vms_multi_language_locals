@@ -2329,6 +2329,7 @@
     "stop_name": "ਸਟਾਪ ਦਾ ਨਾਮ",
     "stop_type": "ਸਟਾਪ ਦੀ ਕਿਸਮ",
     "stop_description": "ਸਟਾਪ ਵਰਣਨ",
+    "stop_route_types": "ਰੂਟ ਦੀਆਂ ਕਿਸਮਾਂ ਬੰਦ ਕਰੋ",
     "geofence_details": "ਜੀਓਫੈਂਸ ਵੇਰਵੇ",
     "basic_details": "बुनियादी ਵੇਰਵੇ"
   },

@@ -2329,6 +2329,7 @@
     "stop_name": "Naam halte",
     "stop_type": "Type halte",
     "stop_description": "Beschrijving halte",
+    "stop_route_types": "Stoproute-typen",
     "geofence_details": "Geofence-details",
     "basic_details": "Basisinformatie"
   },

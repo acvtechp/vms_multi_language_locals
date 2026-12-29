@@ -2329,6 +2329,7 @@
     "stop_name": "ଷ୍ଟପ୍ ନାମ",
     "stop_type": "ଷ୍ଟପ୍ ପ୍ରକାର",
     "stop_description": "ଷ୍ଟପ୍ ବିବରଣୀ",
+    "stop_route_types": "ରୁଟ୍ ପ୍ରକାରଗୁଡିକ ବନ୍ଦ କରନ୍ତୁ",
     "geofence_details": "ଜିଓଫେନ୍ସ ବିବରଣୀ",
     "basic_details": "ମୌଳିକ ବିବରଣୀ"
   },

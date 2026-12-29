@@ -2329,6 +2329,7 @@
     "stop_name": "نام توقف",
     "stop_type": "نوع توقف",
     "stop_description": "توضیحات توقف",
+    "stop_route_types": "توقف انواع مسیر",
     "geofence_details": "جزئیات محدوده جغرافیایی",
     "basic_details": "جزئیات پایه"
   },

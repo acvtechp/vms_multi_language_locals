@@ -2329,6 +2329,7 @@
     "stop_name": "स्टप नाम",
     "stop_type": "स्टप प्रकार",
     "stop_description": "स्टप वर्णन",
+    "stop_route_types": "रूट प्रकार रोखुगु",
     "geofence_details": "जिओफेन्स विवरण",
     "basic_details": "मूल विवरण"
   },

@@ -2329,6 +2329,7 @@
     "stop_name": " ನಿಲುಗಡೆ ಹೆಸರು",
     "stop_type": " ನಿಲುಗಡೆ ಪ್ರಕಾರ",
     "stop_description": "ನಿಲುಗಡೆ ವಿವರಣೆ",
+    "stop_route_types": "ನಿಲುಗಡೆ ಮಾರ್ಗದ ಪ್ರಕಾರಗಳನ್ನು ನಿಲ್ಲಿಸಿ",
     "geofence_details": "ಜಿಯೋಫೆನ್ಸ್ ವಿವರಗಳು",
     "basic_details": "ಮeಲಭೂತ ವಿವರಗಳು"
   },

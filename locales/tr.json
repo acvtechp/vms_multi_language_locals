@@ -2329,6 +2329,7 @@
     "stop_name": "Durak Adı",
     "stop_type": "Durak Türü",
     "stop_description": "Durak Açıklaması",
+    "stop_route_types": "Durak Rota Türlerini Durdur",
     "geofence_details": "Coğrafi Çit Detayları",
     "basic_details": "Temel Detaylar"
   },

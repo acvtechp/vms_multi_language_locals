@@ -2329,6 +2329,7 @@
     "stop_name": "స్టాప్ పేరు",
     "stop_type": "స్టాప్ రకం",
     "stop_description": "స్టాప్ వివరణ",
+    "stop_route_types": "రూట్ రకాలను ఆపు",
     "geofence_details": "జియోఫెన్స్ వివరాలు",
     "basic_details": "ప్రాథమిక వివరాలు"
   },

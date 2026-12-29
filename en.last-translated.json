@@ -2329,6 +2329,7 @@
     "stop_name": "Stop Name",
     "stop_type": "Stop Type",
     "stop_description": "Stop Description",
+    "stop_route_types": "Stop Route Types",
     "geofence_details": "Geofence Details",
     "basic_details": "Basic Details"
   },

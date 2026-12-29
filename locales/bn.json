@@ -2329,6 +2329,7 @@
     "stop_name": "স্টপের নাম",
     "stop_type": "স্টপের ধরণ",
     "stop_description": "স্টপের বিবরণ",
+    "stop_route_types": "স্টপ রুট প্রকার",
     "geofence_details": "জিওফেন্স বিবরণ",
     "basic_details": "মূল বিবরণ"
   },

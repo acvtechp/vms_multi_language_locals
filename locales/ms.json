@@ -2329,6 +2329,7 @@
     "stop_name": "Nama Perhentian",
     "stop_type": "Jenis Perhentian",
     "stop_description": "Penerangan Perhentian",
+    "stop_route_types": "Hentikan Jenis Laluan",
     "geofence_details": "Butiran Geofence",
     "basic_details": "Butiran Asas"
   },

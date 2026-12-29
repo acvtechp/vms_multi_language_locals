@@ -2329,6 +2329,7 @@
     "stop_name": "שם תחנה",
     "stop_type": "סוג תחנה",
     "stop_description": "תיאור תחנה",
+    "stop_route_types": "הפסק סוגי מסלולים",
     "geofence_details": "פרטי גדר גיאוגרפית",
     "basic_details": "פרטים בסיסיים"
   },

@@ -2329,6 +2329,7 @@
     "stop_name": "停留所名",
     "stop_type": "停留所タイプ",
     "stop_description": "停留所の説明",
+    "stop_route_types": "ルートタイプの停止",
     "geofence_details": "ジオフェンスの詳細",
     "basic_details": "基本詳細"
   },

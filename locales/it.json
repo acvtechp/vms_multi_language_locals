@@ -2329,6 +2329,7 @@
     "stop_name": "Nome sosta",
     "stop_type": "Tipo di sosta",
     "stop_description": "Descrizione sosta",
+    "stop_route_types": "Interrompi i tipi di percorso",
     "geofence_details": "Dettagli geofence",
     "basic_details": "Dettagli di base"
   },

@@ -2329,6 +2329,7 @@
     "stop_name": "Nombre de la parada",
     "stop_type": "Tipo de parada",
     "stop_description": "Descripción de la parada",
+    "stop_route_types": "Detener tipos de ruta",
     "geofence_details": "Detalles de la geocerca",
     "basic_details": "Detalles básicos"
   },

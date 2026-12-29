@@ -2329,6 +2329,7 @@
     "stop_name": "Nama Pemberhentian",
     "stop_type": "Jenis Pemberhentian",
     "stop_description": "Deskripsi Pemberhentian",
+    "stop_route_types": "Hentikan Jenis Rute",
     "geofence_details": "Detail Geofence",
     "basic_details": "Detail Dasar"
   },

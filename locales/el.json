@@ -2329,6 +2329,7 @@
     "stop_name": "Όνομα Στάσης",
     "stop_type": "Τύπος Στάσης",
     "stop_description": "Περιγραφή Στάσης",
+    "stop_route_types": "Διακοπή τύπων διαδρομής",
     "geofence_details": "Λεπτομέρειες Γεωφράγματος",
     "basic_details": "Βασικές Λεπτομέρειες"
   },

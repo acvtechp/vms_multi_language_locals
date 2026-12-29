@@ -2329,6 +2329,7 @@
     "stop_name": "Nom de l'arrêt",
     "stop_type": "Type d'arrêt",
     "stop_description": "Description de l'arrêt",
+    "stop_route_types": "Arrêter les types d'itinéraires",
     "geofence_details": "Détails du géorepérage",
     "basic_details": "Détails de base"
   },

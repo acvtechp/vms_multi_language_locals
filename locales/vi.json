@@ -2329,6 +2329,7 @@
     "stop_name": "Tên điểm dừng",
     "stop_type": "Loại điểm dừng",
     "stop_description": "Mô tả điểm dừng",
+    "stop_route_types": "Dừng các loại tuyến đường",
     "geofence_details": "Chi tiết hàng rào địa lý",
     "basic_details": "Thông tin cơ bản"
   },

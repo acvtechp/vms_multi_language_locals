@@ -2329,6 +2329,7 @@
     "stop_name": "Jina la Kituo",
     "stop_type": "Aina ya Kituo",
     "stop_description": "Maelezo ya Kituo",
+    "stop_route_types": "Acha Aina za Njia",
     "geofence_details": "Maelezo ya Geofence",
     "basic_details": "Maelezo ya Msingi"
   },

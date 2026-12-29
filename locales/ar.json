@@ -2329,6 +2329,7 @@
     "stop_name": "اسم المحطة",
     "stop_type": "نوع المحطة",
     "stop_description": "وصف المحطة",
+    "stop_route_types": "إيقاف أنواع المسارات",
     "geofence_details": "تفاصيل السياج الجغرافي",
     "basic_details": "التفاصيل الأساسية"
   },

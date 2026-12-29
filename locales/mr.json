@@ -2329,6 +2329,7 @@
     "stop_name": "थांबा नाव",
     "stop_type": "थांबा प्रकार",
     "stop_description": "थांबा वर्णन",
+    "stop_route_types": "थांबा मार्ग प्रकार",
     "geofence_details": "जिओफेन्स तपशील",
     "basic_details": "मूळ तपशील"
   },

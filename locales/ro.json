@@ -2329,6 +2329,7 @@
     "stop_name": "Nume oprire",
     "stop_type": "Tip oprire",
     "stop_description": "Descriere oprire",
+    "stop_route_types": "Opriți tipurile de rute",
     "geofence_details": "Detalii geofence",
     "basic_details": "Detalii de bază"
   },

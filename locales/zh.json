@@ -2329,6 +2329,7 @@
     "stop_name": "站点名称",
     "stop_type": "站点类型",
     "stop_description": "站点描述",
+    "stop_route_types": "停止路线类型",
     "geofence_details": "地理围栏详情",
     "basic_details": "基本详情"
   },

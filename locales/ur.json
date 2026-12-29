@@ -2329,6 +2329,7 @@
     "stop_name": "اسٹاپ کا نام",
     "stop_type": "اسٹاپ کی قسم",
     "stop_description": "اسٹاپ کی تفصیل",
+    "stop_route_types": "اسٹاپ روٹ کی قسمیں",
     "geofence_details": "جیو فینس کی تفصیلی معلومات",
     "basic_details": "بنیادی تفصیلات"
   },

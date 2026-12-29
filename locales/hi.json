@@ -2329,6 +2329,7 @@
     "stop_name": "स्टॉप का नाम",
     "stop_type": "स्टॉप का प्रकार",
     "stop_description": "स्टॉप विवरण",
+    "stop_route_types": "रूट के प्रकार रोकें",
     "geofence_details": "जियोफेंस विवरण",
     "basic_details": "बुनियादी विवरण"
   },

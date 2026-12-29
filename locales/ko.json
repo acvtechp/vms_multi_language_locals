@@ -2329,6 +2329,7 @@
     "stop_name": "정류장 이름",
     "stop_type": "정류장 유형",
     "stop_description": "정류장 설명",
+    "stop_route_types": "노선 유형 중지",
     "geofence_details": "지오펜스 세부 정보",
     "basic_details": "기본 정보"
   },

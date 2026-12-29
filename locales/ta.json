@@ -2329,6 +2329,7 @@
     "stop_name": "நிறுத்த பெயர்",
     "stop_type": "நிறுத்த வகை",
     "stop_description": "நிறுத்த விளக்கம்",
+    "stop_route_types": "நிறுத்த வழி வகைகளை நிறுத்து",
     "geofence_details": "புவிவேலி விவரங்கள்",
     "basic_details": "அடிப்படை விவரங்கள்"
   },

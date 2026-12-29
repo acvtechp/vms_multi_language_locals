@@ -2329,6 +2329,7 @@
     "stop_name": "Назва зупинки",
     "stop_type": "Тип зупинки",
     "stop_description": "Опис зупинки",
+    "stop_route_types": "Зупинити типи маршрутів",
     "geofence_details": "Деталі геозони",
     "basic_details": "Основні дані"
   },

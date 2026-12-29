@@ -2329,6 +2329,7 @@
     "stop_name": "ৰখাসমূহৰ নাম",
     "stop_type": "ৰখাসমূহৰ প্ৰকাৰ",
     "stop_description": "ৰখাসমূহৰ বিৱৰণ",
+    "stop_route_types": "ৰুটৰ প্ৰকাৰসমূহ বন্ধ কৰক",
     "geofence_details": "জ্যোতিবেষ্টনীৰ বিৱৰণ",
     "basic_details": "মূল বিৱৰণ"
   },

@@ -2329,6 +2329,7 @@
     "stop_name": "Nazwa przystanku",
     "stop_type": "Typ przystanku",
     "stop_description": "Opis przystanku",
+    "stop_route_types": "Zatrzymaj typy tras",
     "geofence_details": "Szczegóły geofencingu",
     "basic_details": "Dane podstawowe"
   },

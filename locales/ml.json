@@ -2329,6 +2329,7 @@
     "stop_name": "സ്റ്റോപ്പ് പേര്",
     "stop_type": "സ്റ്റോപ്പ് തരം",
     "stop_description": "സ്റ്റോപ്പ് വിവരണം",
+    "stop_route_types": "റൂട്ട് തരങ്ങൾ നിർത്തുക",
     "geofence_details": "ജിയോഫെൻസ് വിശദാംശങ്ങൾ",
     "basic_details": "അടി본 വിവരങ്ങൾ"
   },

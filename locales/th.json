@@ -2329,6 +2329,7 @@
     "stop_name": "ชื่อจุดหยุด",
     "stop_type": "ประเภทจุดหยุด",
     "stop_description": "คำอธิบายจุดหยุด",
+    "stop_route_types": "หยุดประเภทเส้นทาง",
     "geofence_details": "รายละเอียดขอบเขตทางภูมิศาสตร์",
     "basic_details": "ข้อมูลพื้นฐาน"
   },

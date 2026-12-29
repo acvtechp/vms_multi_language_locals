@@ -2329,6 +2329,7 @@
     "stop_name": "Haltestellenname",
     "stop_type": "Haltestellentyp",
     "stop_description": "Haltestellenbeschreibung",
+    "stop_route_types": "Haltestellentypen stoppen",
     "geofence_details": "Geofence-Details",
     "basic_details": "Grundlegende Details"
   },
